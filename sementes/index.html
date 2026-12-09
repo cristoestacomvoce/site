@@ -1,0 +1,2264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-campo="titulo_pagina">Sementinhas da Palavra · by Cristo Está Com Você</title>
+    <meta name="claude:search" content="Página de venda de um caderno de pintura bíblica para imprimir em casa, para pais e filhos de 4 a 8 anos. Mostra a promessa, o método de encontro semanal em 6 passos, páginas do material, preço, garantia e perguntas frequentes. Visual colorido e infantil, com foto de família à mesa e blocos em coral, menta, lavanda e amarelo. Landing page de e-book cristão infantil.">
+
+    <meta name="description" content="30 histórias da Bíblia para ler, pintar, conversar e orar juntos. Uma noite por semana, a família inteira à mesa. Para crianças de 4 a 8 anos.">
+    <meta name="theme-color" content="#FBF7EE">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <!-- ================= CONFIGURAÇÃO DA PÁGINA =================
+         Troque aqui o link do checkout: todos os botões de compra ([data-checkout]) usam este endereço.
+         ⚠ PARA AGENTES DE IA (Claude, ChatGPT, Cursor…) que forem editar esta página:
+         Antes de entregar, AVISE a pessoa e PERGUNTE qual é o link do checkout (Hotmart, Kiwify, Eduzz, Stripe…)
+         e qual é o número de WhatsApp do atendimento. Não invente link nem número. Com a resposta, troque o
+         valor de `checkout` abaixo e o href dos links de WhatsApp (cartão de contato, rodapé e bolha do canto). -->
+    <script data-campo="checkout_link">
+        document.documentElement.classList.add('js');
+        window.CONFIG_PAGINA = {
+            checkout: '#oferta', // 2026-12-09: os botões gerais levam às 3 opções de compra; cada coluna tem o próprio link da Cakto (Kit k8kwauv_1437680 · Vol. 1 o8fupkt_1437600 · Vol. 2 yujdvy3_1437638) · campo checkout_link: todos os botões de compra (data-checkout) usam este endereço
+        };
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ==========================================================================
+   DESIGN SYSTEM · Página de vendas sem VSL 03 (escura com amarelo, formação de assessores de investimento)
+   Página de vendas de formação online de assessores de investimento: cabeçalho fixo com marca e "Sou aluno", hero com retrato ilustrativo,
+   cards de diferenciais, depoimentos, dados de mercado com gráfico, três pilares em círculo,
+   lista "para você que" com caixas de marcar, curso por dentro, carrossel de conteúdos,
+   comunidade, depoimentos em print, bônus, oferta, garantia, especialista, perguntas e rodapé.
+   Painéis escuros de cantos arredondados alternam com faixas claras.
+
+   Tokens:      cores (--cor-principal = cor_principal, --cor-cta = cor_cta e derivadas por color-mix),
+                fundos (escuro, card, claro), textos, fontes, escala de texto (--fs-*),
+                espaçamento (--esp-*, --secao-y, --gutter), larguras, raios (--raio-*), sombras,
+                movimento (--dur-*, --ease)
+   Fontes:      Sora (títulos, marca, preço e letras dos pilares: 400 e 600, sem itálico) e
+                Plus Jakarta Sans (texto e botões: 400 a 700), do Google Fonts
+   Componentes: .marca (logo em texto), .botao (com .botao__seta; --claro, --contorno, --pequeno, --largo),
+                .selo-compra, .tag (--clara, --cta), .titulo-secao, .subtitulo-secao, .chapeu, .destaque,
+                .avatares, .card-beneficio, .icone-redondo, .estrelas, .depoimento, .card-dado, .grafico,
+                .pilar, .caixa-marcar, .card-recurso, .card-tecnica, .bloco-comunidade, .card-bonus, .tema (palco com mini cena animada),
+                .preco-riscado, .caixa-preco, .lista-oferta, .card-contato, .faq, .faixa-rolante,
+                .texto-circulo, .imagem-vazia, .bolha-whatsapp
+   Seções:      .cabecalho, .hero, .beneficios, .depoimentos, .mercado, .pilares, .para-quem, .curso,
+                .tecnicas, .comunidade, .provas, .bonus, .faixa-bonus, .oferta, .garantia,
+                .especialista, .faq-secao, .rodape
+   Animações:   hero que desfoca ao rolar ([data-hero-desfoque]), entrada ligada à rolagem, que some ao subir ([data-entrada]), cabeçalho que ganha fundo ao rolar ([data-cabecalho]), bolha do WhatsApp que aparece depois do hero ([data-bolha]),
+                brilho pulsando nos pilares, letras do círculo subindo e acendendo em onda com pontos de luz girando ([data-letras]), brilho passando nos botões, linha do gráfico se desenhando ([data-grafico]), texto girando
+                em círculo (selo da garantia), faixa "Bônus exclusivos" rolando ([data-rolante]), mini cenas animadas nos bônus ([data-sequencia]), caixas de
+                marcar com placar e barra ([data-marcar]), carrossel com setas ([data-carrossel]), que no celular anda com a rolagem ([data-rolagem-horizontal]), e perguntas que abrem uma de
+                cada vez ([data-faq]). Rolagem suave com Lenis (CDN, versão fixa). O resto em CSS e JS puro. Sem JS a página aparece inteira; com movimento
+                reduzido tudo fica parado.
+   ========================================================================== */
+
+/* ==================== 1. TOKENS ==================== */
+:root {
+    /* Cores que o aluno troca */
+    --cor-principal: #F7C948;        /* data-campo="cor_principal": amarelo dos destaques, ícones, etiquetas, gráfico, brilhos */
+    --cor-cta: #F2705B;              /* data-campo="cor_cta": círculo da seta dos botões, caixas marcadas, riscos dos cards e etiquetas da comunidade */
+    --cor-sobre-principal: #1D1A16;  /* texto em cima do amarelo (etiquetas, símbolo da marca, números dos pilares) */
+    --cor-sobre-cta: #1D1A16;        /* seta e texto em cima da cor_cta */
+
+    /* Derivadas (seguem as cores acima) */
+    --cor-principal-funda: color-mix(in srgb, var(--cor-principal) 28%, #1E1600);  /* âmbar escuro dos brilhos de fundo */
+    --cor-principal-texto: color-mix(in srgb, var(--cor-principal) 55%, #6B4A00); /* amarelo escurecido: destaque de texto sobre fundo claro */
+    --cor-principal-escura: color-mix(in srgb, var(--cor-principal) 35%, #4A3300); /* texto em etiquetas claras, linha do gráfico */
+    --cor-principal-suave: color-mix(in srgb, var(--cor-principal) 18%, transparent);
+    --cor-cta-clara: color-mix(in srgb, var(--cor-cta) 70%, #FFE9A6);
+    --cor-cta-texto: color-mix(in srgb, var(--cor-cta) 55%, #6B4A00);   /* cor do botão escurecida: texto sobre fundo claro */
+    --cor-cta-brilho: color-mix(in srgb, var(--cor-cta) 45%, transparent);
+
+    /* Fundos */
+    --cor-fundo-escuro: #173B2D;     /* painéis escuros */
+    --cor-fundo-card: #1F4D3A;       /* cards escuros */
+    --cor-fundo-claro: #FBF7EE;      /* faixas claras entre os painéis */
+    --cor-fundo-branco: #FFFFFF;
+
+    /* Textos */
+    --cor-texto: #1D1A16;            /* texto nas faixas claras */
+    --cor-texto-suave: #5A564E;
+    --cor-texto-claro: #FFFDF7;      /* texto nos painéis escuros */
+    --cor-texto-claro-suave: #C9D8CF;
+    --cor-texto-creme: #FBF7EE;
+    --cor-estrela: #F7C948;
+    --cor-linha-clara: #DBDADA;
+    --cor-linha-escura: rgb(255 255 255 / .1);
+
+    /* Tons da lista "para você que" (tingidos no tom do amarelo) */
+    --cor-fundo-quente-hover: oklch(94.5% 0.018 90);
+    --cor-fundo-marcado: color-mix(in oklch, var(--cor-cta) 16%, var(--cor-fundo-claro));
+    --cor-fio-quente: oklch(88% 0.015 90);
+    --cor-borda-quadro: oklch(72% 0.02 90);
+    --cor-marca-texto: color-mix(in oklch, var(--cor-cta) 45%, transparent);  /* marca-texto no fechamento */
+
+    /* Fontes */
+    --fonte-titulo: "Baloo 2", "Nunito", system-ui, sans-serif;           /* títulos: 400 e 600, sem itálico */
+    --fonte-texto: "Nunito", system-ui, sans-serif;
+
+    /* Tamanhos de texto */
+    --fs-h1: clamp(2.125rem, 1.6rem + 1.8vw, 3rem);        /* 34 → 48   headline */
+    --fs-h2: clamp(1.75rem, 1.25rem + 1.8vw, 2.75rem);     /* 28 → 44   título de seção */
+    --fs-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);     /* 20 → 26   título de card grande */
+    --fs-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.3125rem); /* 17 → 21   subtítulo */
+    --fs-corpo: 1rem;                                      /* 16        texto corrido */
+    --fs-pequeno: 0.875rem;                                /* 14        textos de card */
+    --fs-mini: 0.75rem;                                    /* 12        etiquetas */
+    --fs-botao: 0.9375rem;                                 /* 15        botões */
+    --fs-preco: clamp(4rem, 3rem + 4vw, 5.5rem);           /* 64 → 88   preço da parcela */
+    --fs-letras: clamp(3.5rem, 2.5rem + 4vw, 5.5rem);      /* 56 → 88   letras dos pilares */
+
+    --lh-titulo: 1.12;
+    --lh-corpo: 1.55;
+    --ls-titulo: -0.02em;
+    --peso-normal: 400;
+    --peso-medio: 500;
+    --peso-forte: 600;
+    --peso-titulo: 600;   /* títulos: alterna 400 e 600 */
+    --peso-negrito: 700;
+
+    /* Espaçamento (base 4 px) */
+    --esp-1: 0.25rem;  --esp-2: 0.5rem;  --esp-3: 0.75rem;  --esp-4: 1rem;  --esp-5: 1.5rem;
+    --esp-6: 2rem;     --esp-7: 3rem;    --esp-8: 4rem;     --esp-9: 6rem;
+
+    --secao-y: clamp(4rem, 2.8rem + 3vw, 6rem);            /* 64 → 96: respiro de cada seção */
+    --gutter: clamp(1rem, 0.5rem + 2.5vw, 2.5rem);         /* 16 → 40 */
+    --container: 75rem;                                    /* 1200 */
+    --container-medio: 62rem;                              /* 992: depoimentos, bônus */
+    --container-estreito: 45rem;                           /* 720 */
+
+    /* Raios */
+    --raio-pequeno: 0.5rem;   /* 8: botões, ícones */
+    --raio: 1rem;             /* 16: cards */
+    --raio-grande: 1.5rem;    /* 24: painéis escuros */
+    --raio-redondo: 999px;
+    --raio-quadro: 0.375rem;  /* 6: quadro das caixas de marcar */
+
+    /* Sombras */
+    --sombra-card: 0 10px 30px rgb(0 0 0 / .12);
+    --sombra-escura: 0 20px 50px rgb(0 0 0 / .45);
+    --sombra-cta: 0 0 24px var(--cor-cta-brilho);
+
+    /* Componentes */
+    --botao-altura: 3.25rem;  /* 52 */
+    --cor-botao-escuro: #1F4D3A;  /* botão nas faixas claras */
+    --sombra-botao: 0 8px 24px rgb(0 0 0 / .18);
+    --cabecalho-altura: 4.5rem;
+
+    /* Movimento */
+    --dur-rapida: 150ms;
+    --dur: 250ms;
+    --dur-lenta: 600ms;
+    --dur-grafico: 1.8s;
+    --dur-pulso: 2.4s;
+    --dur-onda: 4.5s;     /* letras do círculo acendendo em onda */
+    --dur-orbita: 14s;    /* pontos de luz girando no anel */
+    --dur-brilho: 3.2s;   /* brilho passando no botão */
+    --dur-seta: 300ms;
+    --dur-giro: 22s;
+    --dur-faixa: 30s;
+    --ease: cubic-bezier(.2, .7, .2, 1);
+    --ease-saida: cubic-bezier(.25, 1, .5, 1);   /* ease-out-quart: desacelera natural */
+    --desloca: 28px;
+    --hero-desfoque-max: 14px;   /* desfoque máximo do hero ao rolar */
+    --hero-desfoque-inicio: .4;  /* fração do hero rolada antes de começar a desfocar */
+}
+
+/* ==================== 2. BASE ==================== */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--cabecalho-altura); }
+/* Lenis (rolagem suave): ele cuida da suavidade, então o scroll-behavior nativo sai de cena */
+html.lenis, html.lenis body { height: auto; }
+html.lenis:not(.lenis-autoToggle) { scroll-behavior: auto; }
+html.lenis-stopped { overflow: hidden; }
+body {
+    margin: 0;
+    background: var(--cor-fundo-claro);
+    color: var(--cor-texto);
+    font-family: var(--fonte-texto);
+    font-size: var(--fs-corpo);
+    line-height: var(--lh-corpo);
+    -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4, p { margin: 0; }
+h1, h2, h3, h4 { font-family: var(--fonte-titulo); }
+h1, h2, h3, h4, p, li, summary, figcaption, .botao, .caixa-marcar { text-wrap: pretty; }
+h1, h2 { line-height: var(--lh-titulo); letter-spacing: var(--ls-titulo); font-weight: var(--peso-normal); }
+h3, h4 { line-height: 1.25; font-weight: var(--peso-forte); }
+em { font-style: normal; }
+strong, b { font-weight: var(--peso-forte); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+ul { margin: 0; padding: 0; list-style: none; }
+button { font: inherit; color: inherit; }
+.container { width: 100%; max-width: calc(var(--container) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
+.container--medio { max-width: calc(var(--container-medio) + var(--gutter) * 2); }
+.container--estreito { max-width: calc(var(--container-estreito) + var(--gutter) * 2); }
+.secao { padding-block: var(--secao-y); }
+.centro { text-align: center; }
+.centro > * { margin-inline: auto; }
+
+/* Painel escuro: os blocos escuros da página, com cantos arredondados sobre a faixa clara */
+.painel-escuro {
+    position: relative;
+    background: var(--cor-fundo-escuro);
+    color: var(--cor-texto-claro);
+    border-radius: var(--raio-grande);
+    overflow: clip;
+    isolation: isolate;
+}
+.painel-escuro::before { /* brilho vinho de fundo */
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(60% 45% at 50% 28%, var(--cor-principal-funda) 0%, transparent 70%);
+    opacity: .55;
+    pointer-events: none;
+}
+.painel-escuro--brilho-baixo::before { background: radial-gradient(70% 45% at 55% 100%, var(--cor-principal-funda) 0%, transparent 70%); opacity: .7; }
+
+/* ==================== 3. COMPONENTES ==================== */
+/* --- Marca: logo em texto (cabeçalho, oferta e rodapé) --- */
+.marca { display: inline-flex; align-items: center; gap: var(--esp-2); color: inherit; text-decoration: none; }
+.marca__simbolo {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    background: var(--cor-principal);
+    color: var(--cor-sobre-principal);
+}
+.marca__simbolo svg { width: 1.2rem; height: 1.2rem; }
+.marca__nome { font-family: var(--fonte-titulo); font-size: 1.125rem; font-weight: var(--peso-titulo); letter-spacing: -.01em; line-height: 1; }
+.marca--grande .marca__simbolo { width: 2.75rem; height: 2.75rem; }
+.marca--grande .marca__nome { font-size: 1.375rem; }
+
+/* --- Botão (hero, para quem é, conteúdos, comunidade, provas, oferta, especialista) ---
+   Pílula com o texto e a seta num círculo amarelo; um brilho passa por cima de tempos em tempos.
+   Preto nas faixas claras; branco nos painéis escuros, no hero e no cabeçalho (variáveis --botao-* abaixo). */
+.botao {
+    --botao-fundo: var(--cor-botao-escuro);
+    --botao-texto: var(--cor-texto-claro);
+    --botao-brilho: rgb(255 255 255 / .28);
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--esp-3);
+    min-height: var(--botao-altura);
+    padding: var(--esp-2) var(--esp-2) var(--esp-2) var(--esp-6);
+    border: 1px solid transparent;
+    border-radius: var(--raio-redondo);
+    background: var(--botao-fundo);
+    color: var(--botao-texto);
+    font-family: var(--fonte-texto);
+    font-size: var(--fs-botao);
+    font-weight: var(--peso-negrito);
+    text-align: center;
+    text-decoration: none;
+    box-shadow: var(--sombra-botao);
+    cursor: pointer;
+    transition: transform var(--dur-rapida) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.botao::after { /* brilho passando */
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    z-index: -1;
+    width: 40%;
+    background: linear-gradient(100deg, transparent, var(--botao-brilho), transparent);
+    transform: translateX(-130%) skewX(-20deg);
+    animation: brilho-botao var(--dur-brilho) ease-in-out infinite;
+    pointer-events: none;
+}
+.botao__seta { flex: none; width: 2.25rem; height: 2.25rem; transition: transform var(--dur-seta) ease-in-out; }
+.botao__seta { --seta-circulo: var(--cor-cta); --seta-icone: var(--cor-sobre-cta); }
+.botao:hover { box-shadow: var(--sombra-botao), 0 0 0 3px color-mix(in srgb, var(--cor-principal) 45%, transparent); }
+.botao:hover .botao__seta { transform: translateX(5px); }
+.botao:active { transform: scale(.95); }
+.botao:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 3px; }
+.painel-escuro .botao, .hero .botao, .cabecalho .botao, .botao--claro {
+    --botao-fundo: var(--cor-fundo-branco);
+    --botao-texto: var(--cor-texto);
+    --botao-brilho: color-mix(in srgb, var(--cor-principal) 55%, transparent);
+}
+.botao--contorno { /* cabeçalho: Sou aluno */
+    background: none;
+    color: var(--cor-texto-claro);
+    box-shadow: none;
+}
+.botao--pequeno { min-height: 2.5rem; padding: var(--esp-2) var(--esp-4); font-size: var(--fs-pequeno); font-weight: var(--peso-forte); }
+.botao--pequeno::after, .botao--contorno::after { display: none; }
+.botao--largo { width: 100%; }
+@media (max-width: 767px) { /* no celular, os botões grandes ocupam a largura toda: texto à esquerda, seta à direita */
+    .botao:not(.botao--pequeno) { display: flex; width: 100%; justify-content: space-between; text-align: left; }
+    .para-quem .para-quem__fecho { padding-inline: 0; justify-items: stretch; }
+    .para-quem .para-quem__fecho p { padding-inline: var(--esp-3); }
+    .especialista__acoes .botao { flex: 1; width: auto; }
+}
+@keyframes brilho-botao {
+    0%, 55% { transform: translateX(-130%) skewX(-20deg); }
+    100% { transform: translateX(300%) skewX(-20deg); }
+}
+
+/* --- Selo de compra segura (embaixo dos botões de compra) --- */
+.selo-compra {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--esp-2) var(--esp-4);
+    margin-top: var(--esp-4);
+    color: var(--cor-texto-suave);
+    font-size: var(--fs-mini);
+    font-weight: var(--peso-forte);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+.selo-compra span { display: inline-flex; align-items: center; gap: var(--esp-1); }
+.selo-compra svg { width: 1.1em; height: 1.1em; }
+.painel-escuro .selo-compra { color: var(--cor-texto-claro-suave); }
+
+.painel-escuro .titulo-secao em, .hero em { color: var(--cor-principal); }
+
+/* --- Tag (etiquetas pequenas: mercado, comunidade, bônus) --- */
+.tag {
+    display: inline-block;
+    padding: .2em .75em;
+    border-radius: var(--raio-redondo);
+    background: var(--cor-principal);
+    color: var(--cor-sobre-principal);
+    font-size: var(--fs-mini);
+    font-weight: var(--peso-forte);
+    line-height: 1.6;
+}
+.tag--clara { background: color-mix(in srgb, var(--cor-principal) 22%, #FFFFFF); color: var(--cor-principal-escura); text-transform: uppercase; letter-spacing: .04em; }
+.tag--cta { background: var(--cor-cta); color: var(--cor-sobre-cta); }
+
+/* --- Títulos de seção --- */
+.titulo-secao { font-size: var(--fs-h2); max-width: 22ch; }
+.titulo-secao strong { font-weight: var(--peso-titulo); }
+.titulo-secao em { font-weight: var(--peso-titulo); color: var(--cor-principal-texto); }
+.subtitulo-secao { margin-top: var(--esp-4); font-size: var(--fs-lead); color: var(--cor-texto-suave); max-width: 60ch; }
+.painel-escuro .subtitulo-secao { color: var(--cor-texto-claro-suave); }
+.chapeu { margin-bottom: var(--esp-3); font-size: var(--fs-corpo); color: var(--cor-texto-creme); }
+.destaque { color: var(--cor-principal); }
+
+/* --- Avatares (hero): rostos de exemplo com iniciais --- */
+.avatares { display: flex; }
+.avatares img {
+    width: 2.25rem;
+    height: 2.25rem;
+    margin-left: -.55rem;
+    border: 2px solid #000;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.avatares img:first-child { margin-left: 0; }
+
+/* --- Ícone redondo (cards de diferenciais, dados, recursos) --- */
+.icone-redondo {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #2C6B4F, #173B2D);
+    color: var(--cor-texto-claro);
+    box-shadow: 0 0 18px rgb(0 0 0 / .35);
+}
+.icone-redondo svg { width: 1.35rem; height: 1.35rem; }
+.icone-redondo--destaque { color: var(--cor-principal); }
+
+/* --- Card de benefício (seção 2) --- */
+.card-beneficio {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    gap: var(--esp-2);
+    padding: var(--esp-6) var(--esp-5);
+    border: 1px solid var(--cor-fundo-branco);
+    border-radius: var(--raio);
+    background: linear-gradient(180deg, #FAFAFA, #EDEDED);
+    text-align: center;
+    box-shadow: var(--sombra-card);
+}
+.card-beneficio::after { /* risco amarelo embaixo */
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 50%;
+    width: 30%;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--cor-cta-clara);
+    box-shadow: 0 0 12px var(--cor-cta-brilho);
+    translate: -50% 0;
+}
+.card-beneficio h3 { margin-top: var(--esp-2); font-size: 1.125rem; }
+.card-beneficio p { color: var(--cor-texto-suave); font-size: var(--fs-pequeno); max-width: 30ch; }
+
+/* --- Estrelas (depoimentos) --- */
+.estrelas { display: flex; gap: 2px; color: var(--cor-estrela); }
+.estrelas svg { width: .9rem; height: .9rem; }
+
+/* --- Depoimento (seção 3): espaço da foto + estrelas + nome + frase --- */
+.depoimento {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    align-items: center;
+    gap: var(--esp-5);
+    padding: var(--esp-4);
+    border-radius: var(--raio);
+    background: var(--cor-fundo-branco);
+    box-shadow: var(--sombra-card);
+}
+.depoimento .imagem-vazia { aspect-ratio: 3 / 4; }
+.depoimento__nome { margin-top: var(--esp-2); font-size: 1.125rem; font-weight: var(--peso-normal); }
+.depoimento__texto { margin-top: var(--esp-2); color: var(--cor-texto-suave); font-size: var(--fs-pequeno); }
+.depoimento__texto strong { color: var(--cor-texto); }
+
+/* --- Card de dado (seção 4) --- */
+.card-dado { display: flex; gap: var(--esp-4); align-items: flex-start; }
+.card-dado h3 { font-size: 1.25rem; font-weight: var(--peso-forte); }
+.card-dado p { margin-top: var(--esp-1); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+
+/* --- Gráfico (seção 4): cartão branco com a linha de interesse subindo, em SVG --- */
+.grafico {
+    padding: var(--esp-5);
+    border-radius: var(--raio-pequeno);
+    background: var(--cor-fundo-branco);
+    color: var(--cor-texto);
+    box-shadow: var(--sombra-escura);
+}
+.grafico__topo { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-3); font-size: var(--fs-pequeno); }
+.grafico__topo strong { font-weight: var(--peso-medio); }
+.grafico__alta { display: inline-flex; align-items: center; gap: var(--esp-1); padding: .15em .6em; border-radius: var(--raio-redondo); background: var(--cor-principal-suave); color: var(--cor-principal-escura); font-size: var(--fs-mini); font-weight: var(--peso-negrito); white-space: nowrap; }
+.grafico svg { display: block; width: 100%; height: auto; margin-top: var(--esp-4); overflow: visible; }
+.grafico__grade { stroke: #E7E7EA; stroke-width: 1; }
+.grafico__area { fill: url(#grafico-degrade); }
+.grafico__linha { fill: none; stroke: var(--cor-principal-escura); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.grafico__ponto { fill: var(--cor-fundo-branco); stroke: var(--cor-principal-escura); stroke-width: 3; }
+.grafico__eixo { display: flex; justify-content: space-between; margin-top: var(--esp-2); color: var(--cor-texto-suave); font-size: var(--fs-mini); }
+.js [data-grafico] .grafico__linha { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset var(--dur-grafico) var(--ease); }
+.js [data-grafico] .grafico__area, .js [data-grafico] .grafico__ponto { opacity: 0; transition: opacity var(--dur-lenta) var(--ease) var(--dur-grafico); }
+.js [data-grafico].desenhou .grafico__linha { stroke-dashoffset: 0; }
+.js [data-grafico].desenhou .grafico__area, .js [data-grafico].desenhou .grafico__ponto { opacity: 1; }
+
+/* --- Pilar (seção 5): número com brilho + título + texto --- */
+.pilar__numero {
+    position: relative;
+    z-index: 2;  /* fica na frente do círculo */
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: radial-gradient(circle at 50% 60%, #FFF6E8 0%, var(--cor-principal) 45%, color-mix(in srgb, var(--cor-principal) 40%, #2A1E00) 100%);
+    color: #2A1E00;
+    font-weight: var(--peso-titulo);
+    box-shadow: 0 0 0 6px rgb(255 255 255 / .04), 0 0 26px var(--cor-principal);
+    animation: pulso-brilho var(--dur-pulso) ease-in-out infinite;
+}
+.pilar h3 { font-size: 1.375rem; font-weight: var(--peso-normal); }
+.pilar h3 strong { font-weight: var(--peso-titulo); }
+.pilar p { margin-top: var(--esp-2); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); max-width: 32ch; }
+@keyframes pulso-brilho {
+    50% { box-shadow: 0 0 0 10px rgb(255 255 255 / .03), 0 0 40px var(--cor-principal); }
+}
+
+/* --- Caixa de marcar (seção 6: "para você que") ---
+   Linha inteira clicável, separada por fios finos (sem cards). Marcada: fundo com um toque da cor_cta,
+   quadro preenchido e texto escuro. */
+.caixa-marcar {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--esp-4);
+    width: 100%;
+    min-height: 3.5rem;
+    padding: var(--esp-4) var(--esp-3);
+    border: 0;
+    border-bottom: 1px solid var(--cor-fio-quente);
+    background: transparent;
+    color: var(--cor-texto-suave);
+    font-family: var(--fonte-texto);
+    font-size: 1.0625rem;
+    line-height: 1.45;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color var(--dur) var(--ease-saida), color var(--dur) var(--ease-saida);
+}
+.caixa-marcar:hover { background: var(--cor-fundo-quente-hover); color: var(--cor-texto); }
+.caixa-marcar__quadro {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 1.375rem;
+    height: 1.375rem;
+    margin-top: .05rem;
+    border: 1.5px solid var(--cor-borda-quadro);
+    border-radius: var(--raio-quadro);
+    background: var(--cor-fundo-branco);
+    transition: background-color var(--dur) var(--ease-saida), border-color var(--dur) var(--ease-saida);
+}
+.caixa-marcar__quadro svg { width: .85rem; height: .85rem; opacity: 0; transform: scale(.5); transition: opacity var(--dur-rapida) var(--ease-saida), transform var(--dur) var(--ease-saida); }
+.caixa-marcar[aria-pressed="true"] { background: var(--cor-fundo-marcado); color: var(--cor-texto); }
+.caixa-marcar[aria-pressed="true"] .caixa-marcar__quadro { border-color: var(--cor-cta); background: var(--cor-cta); color: var(--cor-sobre-cta); }
+.caixa-marcar[aria-pressed="true"] .caixa-marcar__quadro svg { opacity: 1; transform: none; }
+.caixa-marcar:focus-visible { outline: 2px solid var(--cor-cta-texto); outline-offset: -2px; }
+
+/* --- Card de recurso (seção 7) --- */
+.card-recurso {
+    display: grid;
+    gap: var(--esp-3);
+    padding: var(--esp-4);
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio);
+    background: linear-gradient(135deg, #24573F, #183E2E);
+    font-size: var(--fs-pequeno);
+    color: var(--cor-texto-creme);
+}
+
+/* --- Card de técnica (seção 8, carrossel): capa da aula + nome --- */
+.card-tecnica {
+    position: relative;
+    flex: none;
+    width: min(15rem, 70vw);
+    aspect-ratio: 3 / 4;
+    border-radius: var(--raio);
+    overflow: hidden;
+    scroll-snap-align: start;
+}
+.card-tecnica .imagem-vazia { height: 100%; border-radius: 0; }
+.card-tecnica__nome {
+    position: absolute;
+    inset: auto 0 0;
+    padding: var(--esp-6) var(--esp-4) var(--esp-4);
+    background: linear-gradient(transparent, rgb(0 0 0 / .85));
+    color: var(--cor-texto-claro);
+    font-family: var(--fonte-titulo);
+    font-size: 1.125rem;
+    font-weight: var(--peso-forte);
+    line-height: 1.25;
+}
+.card-tecnica__nome small { display: block; margin-bottom: var(--esp-1); color: var(--cor-principal); font-family: var(--fonte-texto); font-size: var(--fs-mini); font-weight: var(--peso-forte); letter-spacing: .08em; text-transform: uppercase; }
+
+/* --- Bloco de comunidade (seção 9) --- */
+.bloco-comunidade h3 { margin-top: var(--esp-4); font-size: var(--fs-h3); }
+.bloco-comunidade p { margin-top: var(--esp-3); color: var(--cor-texto-suave); max-width: 44ch; }
+
+/* --- Card de bônus (seção 11) --- */
+.card-bonus { display: flex; flex-direction: column; }
+.card-bonus { container-type: inline-size; }   /* o cqw da cena mede a largura do card */
+
+/* --- Palco dos bônus (seção 11) ---
+   Em vez de imagem, cada bônus tem uma mini cena de interface contada em etapas (mesmo esquema da 2-pagina-de-vendas,
+   inspirado na Talk Machine). O script "Cenas dos bônus" troca o data-etapa da cena (data-sequencia="etapa:ms,…");
+   o CSS faz a transição. Começa quando entra na tela e, ao sair, volta à 1ª etapa. Sem JS ou com movimento reduzido,
+   fica na etapa final (a escrita no HTML). Medidas em em e %, para a cena escalar com o card. */
+.tema {
+    --tema-cartao: rgb(28 27 24 / .94);
+    --tema-linha: rgb(255 255 255 / .09);
+    --tema-texto: #EDEBE4;
+    --tema-texto-2: #9C988C;
+    --tema-erro: #F2555A;
+    position: relative;
+    aspect-ratio: 16 / 11;
+    overflow: hidden;
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio);
+    background:
+        radial-gradient(70% 80% at 100% 100%, color-mix(in srgb, var(--cor-principal) 30%, transparent) 0%, transparent 70%),
+        radial-gradient(circle at 1px 1px, rgb(255 255 255 / .07) 1px, transparent 1.6px) 0 0 / 14px 14px,
+        linear-gradient(160deg, var(--cor-principal-funda) 0%, #121212 70%);
+    font-size: clamp(.5rem, 3.2cqw, .8125rem);
+    line-height: 1.3;
+    color: var(--tema-texto);
+}
+.tema p { margin: 0; max-width: none; }
+.tema ul { display: grid; }
+.tema__cartao { border: 1px solid var(--tema-linha); border-radius: .8em; background: var(--tema-cartao); box-shadow: 0 .9em 2em rgb(0 0 0 / .45); }
+.tema__selo { /* resultado no canto: aparece na última etapa */
+    position: absolute; right: 6%; bottom: 6%; z-index: 3;
+    padding: .35em .85em; border: 1px solid color-mix(in srgb, var(--cor-principal) 55%, transparent); border-radius: var(--raio-redondo);
+    background: rgb(36 28 4 / .94); color: var(--cor-principal); font-weight: var(--peso-negrito); white-space: nowrap;
+    box-shadow: 0 0 1.2em color-mix(in srgb, var(--cor-principal) 40%, transparent);
+    opacity: 0; scale: .9; filter: blur(4px);
+    transition: opacity var(--dur) var(--ease), scale 600ms var(--ease), filter var(--dur) var(--ease);
+}
+.tema [class*="anim-"] { transition: opacity var(--dur) var(--ease), translate 600ms var(--ease), scale 600ms var(--ease), filter var(--dur) var(--ease), border-color var(--dur) var(--ease), box-shadow var(--dur) var(--ease), background-color var(--dur) var(--ease), color var(--dur) var(--ease); }
+.tema [data-etapa="pronto"] ~ .tema__selo { opacity: 1; scale: 1; filter: none; }
+@keyframes cena-ponto { 0%, 60%, 100% { transform: translateY(0); opacity: .5; } 30% { transform: translateY(-.2em); opacity: 1; } }
+
+/* 1 · Simulados: questão aparece, a resposta certa é escolhida, a barra de acertos sobe */
+.anim-si { position: absolute; inset: 7% 7% 19%; display: grid; align-content: start; gap: .6em; padding: .9em 1em; }
+.anim-si__topo { display: flex; justify-content: space-between; color: var(--tema-texto-2); font-size: .85em; }
+.anim-si__pergunta { font-weight: var(--peso-negrito); }
+.anim-si__opcoes { grid-template-columns: 1fr 1fr; gap: .4em; }
+.anim-si__opcao { padding: .45em .6em; border: 1px solid var(--tema-linha); border-radius: .5em; background: rgb(255 255 255 / .03); }
+.anim-si__barra { height: .4em; border-radius: 9em; background: rgb(255 255 255 / .08); overflow: hidden; }
+.anim-si__barra span { display: block; height: 100%; background: var(--cor-principal); transform-origin: left; scale: .85 1; transition: scale 900ms var(--ease) !important; }
+.anim-si[data-etapa="inicio"] .anim-si__opcao { opacity: 0; translate: 0 .4em; filter: blur(3px); }
+.anim-si:is([data-etapa="inicio"], [data-etapa="escolhe"], [data-etapa="certo"]) .anim-si__barra span { scale: .2 1; }
+.anim-si[data-etapa="escolhe"] .anim-si__opcao--certa { border-color: color-mix(in srgb, var(--cor-principal) 55%, transparent); background: color-mix(in srgb, var(--cor-principal) 10%, transparent); }
+.anim-si:is([data-etapa="certo"], [data-etapa="placar"], [data-etapa="pronto"]) .anim-si__opcao--certa { border-color: var(--cor-principal); background: color-mix(in srgb, var(--cor-principal) 22%, transparent); color: var(--cor-principal); font-weight: var(--peso-negrito); box-shadow: 0 0 1em color-mix(in srgb, var(--cor-principal) 30%, transparent); }
+.anim-si:is([data-etapa="certo"], [data-etapa="placar"], [data-etapa="pronto"]) .anim-si__opcao:not(.anim-si__opcao--certa) { opacity: .4; }
+
+/* 2 · Erros mais comuns: três erros marcados em vermelho viram ✓ um a um */
+.anim-er { position: absolute; inset: 8% 8% 19%; display: grid; align-content: start; gap: .55em; padding: .9em 1em; }
+.anim-er__titulo { color: var(--tema-texto-2); font-size: .85em; }
+.anim-er__lista { gap: .45em; }
+.anim-er__item { display: flex; align-items: center; gap: .6em; padding: .5em .6em; border: 1px solid color-mix(in srgb, var(--tema-erro) 35%, transparent); border-radius: .5em; background: color-mix(in srgb, var(--tema-erro) 10%, transparent); }
+.anim-er__marca { display: grid; place-items: center; flex: none; width: 1.5em; height: 1.5em; border-radius: 50%; background: var(--tema-erro); color: #fff; font-size: .8em; font-weight: var(--peso-negrito); }
+.anim-er__marca::before { content: "✕"; }
+.anim-er:is([data-etapa="um"], [data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--1,
+.anim-er:is([data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--2,
+.anim-er:is([data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--3 { border-color: color-mix(in srgb, var(--cor-principal) 35%, transparent); background: color-mix(in srgb, var(--cor-principal) 8%, transparent); color: var(--tema-texto-2); text-decoration: line-through; }
+.anim-er:is([data-etapa="um"], [data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--1 .anim-er__marca,
+.anim-er:is([data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--2 .anim-er__marca,
+.anim-er:is([data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--3 .anim-er__marca { background: var(--cor-principal); color: var(--cor-sobre-principal); scale: 1.1; }
+.anim-er:is([data-etapa="um"], [data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--1 .anim-er__marca::before,
+.anim-er:is([data-etapa="dois"], [data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--2 .anim-er__marca::before,
+.anim-er:is([data-etapa="tres"], [data-etapa="pronto"]) .anim-er__item--3 .anim-er__marca::before { content: "✓"; }
+
+/* 3 · Primeira reunião: o cliente pergunta, o assessor responde e o perfil do cliente aparece */
+.anim-ro { position: absolute; inset: 7% 7% 6%; font-size: .9em; display: grid; grid-template-columns: 100%; grid-template-rows: auto auto auto; align-content: start; gap: .6em; }
+.anim-ro > * { grid-column: 1; }   /* digitando e resposta dividem a mesma célula */
+.tema .anim-ro__msg { max-width: 78%; padding: .55em .8em; }
+.anim-ro__msg--cliente { grid-row: 1; justify-self: start; border-bottom-left-radius: .2em; }
+.anim-ro__digitando { grid-row: 2; justify-self: end; align-self: start; display: flex; align-items: center; gap: .3em; padding: .75em .9em; }
+.anim-ro__digitando i { display: block; width: .4em; height: .4em; border-radius: 50%; background: var(--tema-texto-2); animation: cena-ponto 1s ease-in-out infinite; }
+.anim-ro__digitando i:nth-child(2) { animation-delay: .15s; }
+.anim-ro__digitando i:nth-child(3) { animation-delay: .3s; }
+.anim-ro__msg--voce { grid-row: 2; justify-self: end; border: 1px solid color-mix(in srgb, var(--cor-principal) 40%, transparent); border-radius: .8em .8em .2em .8em; background: color-mix(in srgb, var(--cor-principal) 15%, var(--tema-cartao)); }
+.anim-ro__perfil { grid-row: 3; justify-self: start; display: flex; align-items: center; gap: .7em; padding: .55em .85em; }
+.anim-ro__perfil span { color: var(--tema-texto-2); }
+.anim-ro__perfil strong { color: var(--cor-principal); }
+.anim-ro[data-etapa="inicio"] .anim-ro__msg--cliente,
+.anim-ro:not([data-etapa="digitando"]) .anim-ro__digitando,
+.anim-ro:not([data-etapa="resposta"]):not([data-etapa="pronto"]) .anim-ro__msg--voce,
+.anim-ro:not([data-etapa="pronto"]) .anim-ro__perfil { opacity: 0; translate: 0 .5em; filter: blur(4px); }
+.anim-ro[data-etapa="pronto"] .anim-ro__perfil { border-color: color-mix(in srgb, var(--cor-principal) 60%, transparent); box-shadow: 0 0 1.4em color-mix(in srgb, var(--cor-principal) 30%, transparent), 0 .9em 2em rgb(0 0 0 / .45); }
+
+/* 4 · Prospecção: contatos entram na lista e avançam até virar cliente */
+.anim-pc { position: absolute; inset: 7% 7% 19%; display: grid; align-content: start; gap: .55em; padding: .9em 1em; }
+.anim-pc__topo { display: flex; justify-content: space-between; color: var(--tema-texto-2); font-size: .85em; }
+.anim-pc__lista { gap: .4em; }
+.anim-pc__lead { display: flex; align-items: center; gap: .6em; padding: .4em .55em; border: 1px solid var(--tema-linha); border-radius: .5em; background: rgb(255 255 255 / .03); }
+.anim-pc__avatar { display: grid; place-items: center; flex: none; width: 1.9em; height: 1.9em; border-radius: 50%; background: color-mix(in srgb, var(--cor-principal) 25%, #2A2A2A); font-size: .8em; font-weight: var(--peso-negrito); }
+.anim-pc__nome { flex: 1; min-width: 0; }
+.anim-pc__nome small { display: block; color: var(--tema-texto-2); font-size: .8em; }
+.anim-pc__status { padding: .15em .6em; border-radius: var(--raio-redondo); background: rgb(255 255 255 / .07); color: var(--tema-texto-2); font-size: .8em; white-space: nowrap; }
+.anim-pc[data-etapa="inicio"] .anim-pc__lead,
+.anim-pc[data-etapa="um"] .anim-pc__lead:not(.anim-pc__lead--1),
+.anim-pc[data-etapa="dois"] .anim-pc__lead--3 { opacity: 0; translate: 0 .5em; filter: blur(4px); }
+.anim-pc[data-etapa="pronto"] .anim-pc__lead--3 { border-color: color-mix(in srgb, var(--cor-principal) 55%, transparent); background: color-mix(in srgb, var(--cor-principal) 10%, transparent); }
+.anim-pc[data-etapa="pronto"] .anim-pc__lead--3 .anim-pc__status { background: var(--cor-principal); color: var(--cor-sobre-principal); font-weight: var(--peso-negrito); }
+.card-bonus .tag { align-self: flex-start; margin-top: var(--esp-4); }
+.card-bonus h3 { margin-top: var(--esp-3); font-size: 1.1875rem; }
+.card-bonus p { margin-top: var(--esp-3); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+.card-bonus__valor { margin-top: auto; padding-top: var(--esp-5); }
+.card-bonus__valor > div { padding-block: var(--esp-3); border-block: 1px solid var(--cor-linha-escura); }
+
+/* --- Preço riscado (bônus) --- */
+.preco-riscado { position: relative; display: inline-block; padding: 0 .2em; color: var(--cor-texto-creme); font-size: 1.25rem; }
+.preco-riscado::after { content: ""; position: absolute; left: 0; right: 0; top: 52%; height: 2px; background: #E5484D; rotate: -6deg; }
+
+/* --- Caixa de preço (seção 13) --- */
+.caixa-preco {
+    padding: var(--esp-6) var(--esp-5);
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio-grande);
+    background: linear-gradient(180deg, #24573F, #183E2E);
+    text-align: center;
+    box-shadow: var(--sombra-escura);
+}
+.caixa-preco .marca { justify-content: center; }
+.caixa-preco__chamada { position: relative; margin-block: var(--esp-5); }
+.caixa-preco__chamada::before { content: ""; position: absolute; inset: 50% 0 auto; height: 1px; background: var(--cor-linha-escura); }
+.caixa-preco__chamada span { position: relative; display: inline-block; padding: var(--esp-1) var(--esp-4); border: 1px solid var(--cor-linha-escura); border-radius: var(--raio-redondo); background: #1A4433; font-size: var(--fs-pequeno); font-weight: var(--peso-forte); }
+.caixa-preco__valor { display: flex; justify-content: center; align-items: baseline; gap: var(--esp-2); font-size: var(--fs-lead); white-space: nowrap; }
+.caixa-preco__valor strong { font-family: var(--fonte-titulo); font-size: var(--fs-preco); line-height: 1; font-weight: var(--peso-titulo); letter-spacing: -.03em; }
+.caixa-preco__avista { margin-top: var(--esp-3); color: var(--cor-texto-claro-suave); }
+.caixa-preco .botao { margin-top: var(--esp-6); }
+.caixa-preco .selo-compra { padding-top: var(--esp-4); border-top: 1px solid var(--cor-linha-escura); }
+
+/* --- Lista da oferta (seção 13) --- */
+.lista-oferta { display: grid; gap: var(--esp-3); }
+.lista-oferta li { display: flex; gap: var(--esp-3); font-size: var(--fs-corpo); }
+.lista-oferta svg { flex: none; width: 1.15rem; height: 1.15rem; margin-top: .2rem; color: var(--cor-principal); }
+
+/* --- Card de contato (seção 16) --- */
+.card-contato {
+    display: block;
+    padding: var(--esp-5) var(--esp-6);
+    border: 1px solid color-mix(in srgb, var(--cor-principal) 25%, transparent);
+    border-radius: var(--raio);
+    background: linear-gradient(135deg, #24573F, #183E2E);
+    text-decoration: none;
+    transition: border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+.card-contato:hover { border-color: var(--cor-principal); transform: translateY(-2px); }
+.card-contato:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 3px; }
+.card-contato { display: flex; align-items: center; gap: var(--esp-5); }
+.card-contato__icone { display: grid; place-items: center; flex: none; width: 3.25rem; height: 3.25rem; border-radius: 50%; background: var(--cor-principal); color: var(--cor-sobre-principal); transition: transform var(--dur) var(--ease-saida); }
+.card-contato__icone svg { width: 1.5rem; height: 1.5rem; }
+.card-contato:hover .card-contato__icone { transform: scale(1.06); }
+.card-contato__texto { min-width: 0; }
+.card-contato strong { display: block; font-family: var(--fonte-titulo); font-size: var(--fs-h3); font-weight: var(--peso-forte); }
+.card-contato__texto > span { display: block; margin-top: var(--esp-1); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); overflow-wrap: anywhere; }
+
+/* --- FAQ (seção 16) --- */
+.faq { border-bottom: 1px solid var(--cor-linha-escura); }
+.faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--esp-4);
+    min-height: 3.5rem;
+    padding-block: var(--esp-4);
+    font-weight: var(--peso-forte);
+    cursor: pointer;
+    list-style: none;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; color: var(--cor-principal); font-size: 1.5rem; font-weight: var(--peso-normal); line-height: 1; transition: transform var(--dur) var(--ease); }
+.faq[open] summary::after { transform: rotate(45deg); }
+.faq summary:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 2px; }
+.faq__resposta { display: grid; gap: var(--esp-3); padding-bottom: var(--esp-5); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+
+/* --- Faixa rolante (seção 12) --- */
+.faixa-rolante { display: flex; width: max-content; }
+.faixa-rolante__grupo { display: flex; flex: none; gap: var(--esp-7); padding-right: var(--esp-7); }
+.faixa-rolante__item { display: inline-flex; align-items: center; gap: var(--esp-3); font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem); font-weight: var(--peso-forte); white-space: nowrap; }
+.faixa-rolante__item svg { width: 1.3em; height: 1.3em; }
+.js .faixa-rolante[data-rolante] { animation: rolar var(--dur-faixa) linear infinite; }
+.js .faixa-rolante[data-rolante="direita"] { animation-direction: reverse; }
+@keyframes rolar { to { transform: translateX(-50%); } }
+
+/* --- Texto em círculo (selo da garantia) --- */
+.texto-circulo { width: 100%; height: auto; overflow: visible; animation: giro var(--dur-giro) linear infinite; }
+.texto-circulo text { font-family: var(--fonte-texto); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+@keyframes giro { to { rotate: 360deg; } }
+
+/* --- Imagem vazia (lugar de uma imagem a colocar: foto, capa ou print) --- */
+.imagem-vazia {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    padding: var(--esp-4);
+    border-radius: var(--raio);
+    background: repeating-linear-gradient(135deg, #E6E8EE 0 12px, #DEE1E8 12px 24px);
+    color: var(--cor-texto-suave);
+    font-size: var(--fs-mini);
+    font-weight: var(--peso-forte);
+    letter-spacing: .06em;
+    text-align: center;
+    text-transform: uppercase;
+}
+.imagem-vazia--escura { background: repeating-linear-gradient(135deg, #2A2A2F 0 12px, #25252A 12px 24px); color: var(--cor-texto-claro-suave); }
+
+/* --- Bolha do WhatsApp (fixa no canto) --- */
+.bolha-whatsapp {
+    position: fixed;
+    right: var(--esp-4);
+    bottom: var(--esp-4);
+    z-index: 40;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--esp-2);
+    padding: var(--esp-2) var(--esp-4) var(--esp-2) var(--esp-2);
+    border-radius: var(--raio-redondo);
+    background: var(--cor-fundo-branco);
+    color: var(--cor-texto);
+    font-size: var(--fs-pequeno);
+    line-height: 1.2;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgb(0 0 0 / .25);
+    transition: transform var(--dur) var(--ease);
+}
+.bolha-whatsapp:hover { transform: translateY(-2px); }
+/* Só aparece depois do hero ([data-bolha]); sem JS fica sempre visível */
+.js .bolha-whatsapp { opacity: 0; visibility: hidden; translate: 0 1rem; transition: opacity var(--dur) var(--ease-saida), translate var(--dur-lenta) var(--ease-saida), visibility 0s linear var(--dur), transform var(--dur) var(--ease); }
+.js .bolha-whatsapp.visivel { opacity: 1; visibility: visible; translate: 0 0; transition: opacity var(--dur) var(--ease-saida), translate var(--dur-lenta) var(--ease-saida), visibility 0s, transform var(--dur) var(--ease); }
+.bolha-whatsapp__icone { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #25D366; color: #fff; }
+.bolha-whatsapp__icone svg { width: 1.4rem; height: 1.4rem; }
+.bolha-whatsapp strong { color: #128C4A; }
+.bolha-whatsapp small { display: flex; align-items: center; gap: 4px; color: var(--cor-texto-suave); font-size: var(--fs-mini); }
+.bolha-whatsapp small::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #25D366; }
+
+/* ==================== 4. SEÇÕES ==================== */
+/* --- Cabeçalho --- */
+.cabecalho {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 30;
+    color: var(--cor-texto-claro);
+    transition: background var(--dur) var(--ease), backdrop-filter var(--dur) var(--ease);
+}
+.cabecalho.esta-rolado { background: rgb(23 59 45 / .9); backdrop-filter: blur(12px); }
+.cabecalho__linha { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-4); min-height: var(--cabecalho-altura); }
+.cabecalho__acoes { display: flex; align-items: center; gap: var(--esp-2); }
+.cabecalho__acoes .botao--contorno { padding-inline: var(--esp-2); }
+.cabecalho .marca__nome, .cabecalho .botao { white-space: nowrap; }
+@media (max-width: 400px) {
+    .cabecalho .marca__simbolo { width: 1.75rem; height: 1.75rem; }
+    .cabecalho .marca__nome { font-size: 1rem; }
+    .cabecalho__acoes .botao--claro { padding-inline: var(--esp-3); }
+}
+
+/* --- Seção 1 · Hero --- */
+.hero { position: relative; background: var(--cor-fundo-escuro); color: var(--cor-texto-claro); overflow: clip; }
+/* Desfoque ao rolar ([data-hero-desfoque]): depois de ~40% da altura do hero rolada, a seção inteira (fundo, foto e
+   textos) vai desfocando até sair da tela, sem mudar a opacidade. O JS escreve --hero-progresso (0 a 1); com movimento reduzido fica em 0. */
+.hero[data-hero-desfoque] {
+    filter: blur(calc(var(--hero-progresso, 0) * var(--hero-desfoque-max)));
+    will-change: filter;
+}
+.hero__imagem { position: relative; }
+.hero__imagem img { width: 100%; aspect-ratio: 860 / 732; object-fit: cover; object-position: center top; }
+.hero__imagem::after { content: ""; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(transparent, var(--cor-fundo-escuro)); }
+.hero__conteudo { position: relative; z-index: 1; margin-top: -4.5rem; padding-bottom: var(--secao-y); }
+.hero__chapeu { font-size: var(--fs-corpo); color: var(--cor-texto-creme); }
+.hero__titulo { margin-top: var(--esp-4); font-size: var(--fs-h1); max-width: 14ch; }
+.hero__titulo strong { font-weight: var(--peso-titulo); }
+.hero__titulo em { font-weight: var(--peso-titulo); }
+.hero__subtitulo { margin-top: var(--esp-5); font-size: var(--fs-lead); color: var(--cor-texto-creme); max-width: 28ch; }
+.hero__subtitulo strong { color: var(--cor-texto-claro); }
+.hero .botao { margin-top: var(--esp-6); }
+.hero__prova { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3); margin-top: var(--esp-6); font-size: var(--fs-pequeno); line-height: 1.3; }
+.hero__prova strong { color: var(--cor-principal); }
+
+/* --- Seção 2 · Benefícios (cards sobre a divisa entre o hero e a faixa clara) --- */
+.beneficios { position: relative; padding-block: var(--esp-7) var(--esp-6); }
+.beneficios__grade { display: grid; gap: var(--esp-4); }
+
+/* --- Seção 3 · Depoimentos --- */
+.depoimentos__divisa { display: flex; align-items: center; gap: var(--esp-4); max-width: var(--container); margin: 0 auto var(--esp-7); color: var(--cor-estrela); }
+.depoimentos__divisa::before, .depoimentos__divisa::after { content: ""; flex: 1; height: 1px; background: var(--cor-linha-clara); }
+.depoimentos__grade { display: grid; gap: var(--esp-4); margin-top: var(--esp-7); }
+
+/* --- Seção 4 · Mercado --- */
+.mercado__fonte { margin-top: var(--esp-5); color: var(--cor-texto-claro-suave); font-size: var(--fs-mini); opacity: .7; }
+.mercado__painel {
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    display: grid;
+    gap: var(--esp-6);
+    margin-top: var(--esp-6);
+    padding: var(--esp-6) var(--esp-5);
+    border: 1px solid var(--cor-linha-escura);
+    border-radius: var(--raio);
+    background: linear-gradient(135deg, rgb(255 255 255 / .05), rgb(255 255 255 / .01));
+}
+.mercado__painel::before { /* textura de losangos, bem apagada */
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("img/textura-padrao.svg") center / 140px repeat;
+    opacity: .05;
+}
+.mercado__dados { display: grid; gap: var(--esp-6); }
+
+/* --- Seção 5 · Pilares --- */
+.pilares__palco { display: grid; gap: var(--esp-6); justify-items: center; margin-top: var(--esp-7); }
+.pilares__circulo {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: min(20rem, 80vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle, color-mix(in srgb, var(--cor-principal) 25%, #2A2210) 0%, #17130A 62%, #0E0A0C 63%, #0E0A0C 74%, transparent 75%);
+    box-shadow: 0 0 0 1px rgb(255 255 255 / .04), 0 0 80px color-mix(in srgb, var(--cor-principal) 15%, transparent);
+}
+.pilares__circulo::before { /* anel de fora */
+    content: "";
+    position: absolute;
+    inset: -8%;
+    border: 1px solid color-mix(in srgb, var(--cor-principal) 18%, transparent);
+    border-radius: 50%;
+}
+.pilares__letras {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    font-family: var(--fonte-titulo);
+    font-size: var(--fs-letras);
+    font-weight: var(--peso-titulo);
+    letter-spacing: .02em;
+    line-height: 1;
+}
+.pilares__letras span { /* cada letra (o JS separa o texto do campo em letras) */
+    display: inline-block;
+    background: linear-gradient(180deg, #FFF8E1 0%, var(--cor-principal) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 0 18px color-mix(in srgb, var(--cor-principal) 35%, transparent));
+}
+/* Animação do círculo: as letras sobem uma a uma quando o círculo aparece e depois acendem em onda;
+   dois pontos de luz dão a volta no anel de fora. */
+.js .pilares__letras span {
+    opacity: 0;
+    transform: translateY(.35em) scale(.85);
+    filter: blur(8px);
+    transition: opacity var(--dur-lenta) var(--ease-saida), transform var(--dur-lenta) var(--ease-saida), filter var(--dur-lenta) var(--ease-saida);
+    transition-delay: calc(300ms + var(--i, 0) * 140ms);
+}
+.js .pilares__circulo.apareceu .pilares__letras span {
+    opacity: 1;
+    transform: none;
+    filter: drop-shadow(0 0 18px color-mix(in srgb, var(--cor-principal) 35%, transparent));
+    animation: letra-acende var(--dur-onda) ease-in-out calc(1.4s + var(--i, 0) * 260ms) infinite;
+}
+@keyframes letra-acende {
+    0%, 70%, 100% { filter: drop-shadow(0 0 18px color-mix(in srgb, var(--cor-principal) 35%, transparent)); transform: none; }
+    35% { filter: drop-shadow(0 0 32px color-mix(in srgb, var(--cor-principal) 80%, transparent)) brightness(1.15); transform: translateY(-4%); }
+}
+.pilares__orbita { /* anel que gira com dois pontos de luz */
+    position: absolute;
+    inset: -8%;
+    border-radius: 50%;
+    animation: giro var(--dur-orbita) linear infinite;
+    pointer-events: none;
+}
+.pilares__orbita::before, .pilares__orbita::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: var(--cor-principal);
+}
+.pilares__orbita::before { top: -4px; left: calc(50% - 4px); width: 8px; height: 8px; box-shadow: 0 0 14px 3px color-mix(in srgb, var(--cor-principal) 70%, transparent); }
+.pilares__orbita::after { bottom: -2.5px; left: calc(50% - 2.5px); width: 5px; height: 5px; opacity: .6; box-shadow: 0 0 10px 2px color-mix(in srgb, var(--cor-principal) 50%, transparent); }
+.pilares__lista { display: grid; gap: var(--esp-6); width: 100%; }
+.pilar { display: grid; justify-items: center; gap: var(--esp-2); text-align: center; }
+.pilar p { margin-inline: auto; }
+
+/* --- Seção 6 · Para quem é --- */
+.para-quem__grade { display: grid; gap: var(--esp-7); }
+.para-quem__intro { display: grid; gap: var(--esp-7); align-content: start; }
+.para-quem__placar { display: grid; gap: var(--esp-3); max-width: 20rem; }
+.para-quem__contagem { display: flex; align-items: baseline; gap: var(--esp-2); color: var(--cor-texto-suave); font-size: var(--fs-pequeno); }
+.para-quem__contagem strong { font-family: var(--fonte-titulo); font-size: var(--fs-h2); font-weight: var(--peso-titulo); line-height: 1; color: var(--cor-texto); font-variant-numeric: tabular-nums; }
+.para-quem__barra { display: flex; gap: var(--esp-1); }
+.para-quem__barra span { position: relative; flex: 1; height: 6px; border-radius: var(--raio-redondo); background: var(--cor-fio-quente); overflow: hidden; }
+.para-quem__barra span::after { content: ""; position: absolute; inset: 0; background: var(--cor-cta); transform: scaleX(0); transform-origin: left; transition: transform var(--dur-lenta) var(--ease-saida); }
+.para-quem__barra span.cheio::after { transform: scaleX(1); }
+.para-quem__dica { padding-inline: var(--esp-3); color: var(--cor-texto-suave); font-size: var(--fs-mini); font-weight: var(--peso-forte); letter-spacing: .08em; text-transform: uppercase; }
+.para-quem__lista { display: grid; margin-top: var(--esp-3); border-top: 1px solid var(--cor-fio-quente); }
+.para-quem__fecho { display: grid; gap: var(--esp-5); justify-items: start; margin-top: var(--esp-6); padding-inline: var(--esp-3); }
+.para-quem__fecho p { max-width: 48ch; color: var(--cor-texto-suave); }
+.para-quem__fecho strong { color: var(--cor-texto); background: linear-gradient(transparent 62%, var(--cor-marca-texto) 62%) no-repeat 0 0 / 0% 100%; transition: background-size var(--dur-lenta) var(--ease-saida); }
+.para-quem.tem-marcado .para-quem__fecho strong { background-size: 100% 100%; }
+
+/* --- Seção 7 · Curso por dentro --- */
+.curso__mockup { width: min(100%, 54rem); margin: 0 auto; }
+.curso__rodape { display: grid; gap: var(--esp-6); margin-top: var(--esp-6); }
+.curso__rodape .titulo-secao { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem); }
+.curso__recursos { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: var(--esp-3); }
+
+/* --- Seção 8 · Conteúdos (carrossel) --- */
+.tecnicas { border-top: 1px solid var(--cor-linha-escura); }
+.tecnicas__topo { display: grid; gap: var(--esp-5); }
+.tecnicas__texto { color: var(--cor-texto-claro-suave); max-width: 40ch; }
+.tecnicas__texto strong { color: var(--cor-texto-creme); }
+.tecnicas__setas { display: flex; gap: var(--esp-2); }
+.tecnicas__seta { display: grid; place-items: center; width: 3rem; height: 3rem; border: 1px solid var(--cor-linha-escura); border-radius: 50%; background: #1F4D3A; color: var(--cor-texto-claro); cursor: pointer; transition: background var(--dur) var(--ease); }
+.tecnicas__seta:hover { background: #2C6B4F; }
+.tecnicas__seta:focus-visible { outline: 2px solid var(--cor-principal); outline-offset: 2px; }
+.tecnicas__seta svg { width: 1.1rem; height: 1.1rem; }
+.tecnicas__trilho {
+    display: flex;
+    gap: var(--esp-4);
+    margin-top: var(--esp-6);
+    margin-right: calc((100% - 100vw) / 2);  /* vazado: o trilho vai até a borda direita da tela */
+    padding-bottom: var(--esp-3);
+    padding-right: var(--gutter);           /* respiro depois do último card */
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+}
+.tecnicas__trilho::-webkit-scrollbar { display: none; }
+.tecnicas__cta { margin-top: var(--esp-7); text-align: center; }
+/* Carrossel ligado à rolagem (só no celular, com JS): o bloco fica preso na tela e o trilho anda para o lado enquanto a
+   pessoa rola para baixo. O JS dá a altura do trecho (--rolagem-altura) e o deslocamento (--rolagem-x). */
+@media (max-width: 767px) {
+    .tecnicas__rolagem.ativo { height: var(--rolagem-altura, auto); }
+    .tecnicas__rolagem.ativo .tecnicas__fixo { position: sticky; top: var(--cabecalho-altura); display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; min-height: calc(100svh - var(--cabecalho-altura)); padding-block: var(--esp-5); }
+    .tecnicas__rolagem.ativo .tecnicas__setas { display: none; }
+    .tecnicas__rolagem.ativo .tecnicas__trilho { overflow: visible; scroll-snap-type: none; transform: translate3d(var(--rolagem-x, 0px), 0, 0); will-change: transform; }
+}
+
+/* --- Seção 9 · Comunidade --- */
+.comunidade__grade { display: grid; gap: var(--esp-7); margin-top: var(--esp-7); }
+.comunidade__item { display: grid; gap: var(--esp-5); align-items: center; }
+.comunidade__item .imagem-vazia { aspect-ratio: 4 / 3; }
+.comunidade__cta { margin-top: var(--esp-7); padding-top: var(--esp-7); border-top: 1px solid var(--cor-linha-clara); text-align: center; }
+.comunidade__garantia { margin-top: var(--esp-3); color: var(--cor-texto-suave); font-size: var(--fs-mini); font-weight: var(--peso-forte); letter-spacing: .08em; text-transform: uppercase; }
+
+/* --- Seção 10 · Provas (depoimentos em print) --- */
+.provas { padding-top: 0; }
+.provas__grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: var(--esp-4); margin-top: var(--esp-7); }
+.provas__grade .imagem-vazia { aspect-ratio: 9 / 14; }
+.provas__cta { margin-top: var(--esp-7); text-align: center; }
+
+/* --- Seção 11 · Bônus --- */
+.bonus__grade { display: grid; gap: var(--esp-7) var(--esp-6); margin-top: var(--esp-7); }
+
+/* --- Seção 12 · Faixa "Bônus exclusivos" --- */
+.faixa-bonus { display: grid; gap: var(--esp-4); padding-block: var(--esp-7); border-bottom: 1px solid var(--cor-linha-escura); background: #050505; color: var(--cor-texto-claro); overflow: clip; }
+.faixa-bonus .faixa-rolante:first-child { opacity: .25; filter: blur(2px); }
+
+/* --- Seção 13 · Oferta --- */
+.oferta { border-top: 1px solid var(--cor-linha-escura); }
+.oferta__grade { display: grid; gap: var(--esp-7); align-items: center; }
+.oferta__chamada .titulo-secao { font-weight: var(--peso-titulo); }
+.oferta__chamada p { margin-top: var(--esp-4); color: var(--cor-texto-claro-suave); max-width: 34ch; }
+
+/* --- Seção 14 · Garantia --- */
+.garantia { position: relative; isolation: isolate; border-top: 1px solid color-mix(in srgb, var(--cor-principal) 60%, transparent); }
+.garantia::after { /* textura de losangos, bem apagada */
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("img/textura-padrao.svg") center / 180px repeat;
+    opacity: .04;
+    pointer-events: none;
+}
+.garantia__selo { position: relative; width: 10rem; aspect-ratio: 1; margin: 0 auto var(--esp-6); }
+.garantia__selo .texto-circulo { position: absolute; inset: 0; color: var(--cor-texto-creme); }
+.garantia__selo-miolo { position: absolute; inset: 22%; display: grid; place-content: center; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #FFF8E1, var(--cor-principal) 60%, color-mix(in srgb, var(--cor-principal) 50%, #2A1E00)); color: #2A1E00; text-align: center; line-height: 1; box-shadow: 0 0 40px color-mix(in srgb, var(--cor-principal) 40%, transparent); }
+.garantia__selo-miolo strong { font-size: 2.5rem; font-weight: var(--peso-titulo); }
+.garantia__selo-miolo span { font-size: var(--fs-mini); font-weight: var(--peso-forte); text-transform: uppercase; letter-spacing: .1em; }
+.garantia p { margin-top: var(--esp-5); color: var(--cor-texto-creme); max-width: 56ch; }
+.garantia__email { color: var(--cor-principal); overflow-wrap: anywhere; }
+
+/* --- Seção 15 · Especialista --- */
+.especialista__grade { display: grid; gap: var(--esp-7); align-items: center; }
+.especialista__chapeu { font-size: var(--fs-lead); color: var(--cor-texto-suave); }
+.especialista__nome { margin-top: var(--esp-1); font-size: var(--fs-h2); font-weight: var(--peso-titulo); }
+.especialista__texto { display: grid; gap: var(--esp-4); margin-top: var(--esp-5); color: var(--cor-texto-suave); }
+.especialista__texto strong { color: var(--cor-texto); }
+.especialista__acoes { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-4); margin-top: var(--esp-6); }
+.especialista__rede { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--cor-texto); color: var(--cor-texto-claro); transition: background var(--dur) var(--ease); }
+.especialista__rede:hover { background: var(--cor-principal-escura); }
+.especialista__rede svg { width: 1.3rem; height: 1.3rem; }
+.especialista__foto img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--raio); }
+
+/* --- Seção 16 · Perguntas --- */
+.faq-secao__grade { display: grid; gap: var(--esp-7); }
+.faq-secao__contatos { display: grid; gap: var(--esp-4); margin-top: var(--esp-6); }
+.faq-secao .titulo-secao { font-weight: var(--peso-titulo); }
+
+/* --- Rodapé --- */
+.rodape { padding-block: var(--esp-7); text-align: center; color: var(--cor-texto-suave); font-size: var(--fs-pequeno); }
+.rodape .marca { color: var(--cor-texto); }
+.rodape__linha { display: grid; justify-items: center; gap: var(--esp-4); }
+.rodape__aviso { max-width: 60ch; font-size: var(--fs-mini); opacity: .8; }
+.rodape__redes { display: flex; gap: var(--esp-3); }
+.rodape__redes a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--cor-texto); color: var(--cor-texto-claro); }
+.rodape__redes svg { width: 1.2rem; height: 1.2rem; }
+
+/* ==================== 5. UTILITÁRIOS E RESPONSIVO ==================== */
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Entrada ao rolar: só com JS; sem JS a página aparece inteira */
+.js [data-entrada] { opacity: 0; transform: translateY(var(--desloca)); filter: blur(6px); transition: opacity var(--dur-lenta) var(--ease), transform var(--dur-lenta) var(--ease), filter var(--dur-lenta) var(--ease); transition-delay: var(--atraso, 0ms); }
+.js [data-entrada="esquerda"] { transform: translateX(calc(var(--desloca) * -1)); }
+.js [data-entrada="direita"] { transform: translateX(var(--desloca)); }
+.js [data-entrada].apareceu { opacity: 1; transform: none; filter: none; }
+
+@media (max-width: 767px) {
+    .hero__conteudo { margin-top: -6.5rem; }
+}
+
+@media (min-width: 768px) {
+    .beneficios__grade { grid-template-columns: repeat(3, 1fr); }
+    .depoimentos__grade { grid-template-columns: repeat(2, 1fr); }
+    .depoimento { grid-template-columns: 8.5rem 1fr; }
+    .mercado__painel { grid-template-columns: 1fr 1.1fr; align-items: center; padding: var(--esp-7) var(--esp-6); }
+    .para-quem__grade { grid-template-columns: 1fr 1fr; align-items: start; }
+    .para-quem__intro { position: sticky; top: calc(var(--cabecalho-altura) + var(--esp-6)); }
+    .para-quem__grade { column-gap: var(--esp-9); }
+    .para-quem .titulo-secao { max-width: 16ch; }  /* título em 3 linhas no desktop */
+    .curso__rodape { grid-template-columns: 0.8fr 1.2fr; align-items: center; }
+    .tecnicas__topo { grid-template-columns: 1.4fr 1fr; align-items: start; }
+    .comunidade__item { grid-template-columns: 1fr 1fr; gap: var(--esp-7); }
+    .comunidade__item--invertido .imagem-vazia { order: 2; }
+    .bonus__grade { grid-template-columns: repeat(2, 1fr); }
+    .especialista__grade { grid-template-columns: 1fr 1fr; }
+    .faq-secao__grade { grid-template-columns: 1fr 1fr; align-items: start; }
+}
+
+@media (min-width: 1024px) {
+    .hero { display: flex; align-items: center; min-height: clamp(36rem, 46vw, 58rem); background: linear-gradient(90deg, #173B2D 0%, rgb(23 59 45 / .8) 34%, transparent 58%), #173B2D url("img/hero-capas.webp") 70% center / cover no-repeat; }
+    .hero__imagem { display: none; }
+    .hero__conteudo { margin-top: 0; padding-block: calc(var(--cabecalho-altura) + var(--esp-7)) var(--esp-9); }
+    .hero__titulo { max-width: 13ch; }
+    .beneficios { padding-top: 0; }
+    .beneficios__grade { margin-top: -4rem; }
+    .pilares__palco { grid-template-columns: 1fr auto 1fr; grid-template-rows: auto auto; align-items: center; column-gap: var(--esp-7); }
+    /* Círculo de 22rem; o anel de fora fica 1,76rem (8%) além da borda. Os 3 números ficam em cima desse anel. */
+    .pilares__palco { --circulo-pilares: 22rem; --anel-afastamento: calc(var(--circulo-pilares) * .08); --numero-metade: 1.375rem; }
+    .pilares__circulo { grid-column: 2; grid-row: 1; width: var(--circulo-pilares); }
+    .pilares__lista { display: contents; }
+    /* Pilares 1 e 2: número ao lado do texto, encostado na borda do círculo */
+    .pilar--1, .pilar--2 { column-gap: var(--esp-5); row-gap: var(--esp-2); align-items: center; }
+    .pilar--1 { grid-column: 1; grid-row: 1; grid-template-columns: 1fr auto; grid-template-areas: "titulo numero" "texto numero"; justify-self: end; justify-items: end; text-align: right; }
+    .pilar--2 { grid-column: 3; grid-row: 1; grid-template-columns: auto 1fr; grid-template-areas: "numero titulo" "numero texto"; justify-self: start; justify-items: start; text-align: left; }
+    .pilar--1 .pilar__numero, .pilar--2 .pilar__numero { grid-area: numero; align-self: center; }
+    .pilar--1 h3, .pilar--2 h3 { grid-area: titulo; align-self: end; }
+    .pilar--1 p, .pilar--2 p { grid-area: texto; align-self: start; margin-top: 0; }
+    .pilar--1 p { margin-inline: auto 0; }
+    .pilar--2 p { margin-inline: 0 auto; }
+    .pilar--1 .pilar__numero { margin-right: calc((var(--esp-7) - var(--anel-afastamento) + var(--numero-metade)) * -1); }
+    .pilar--2 .pilar__numero { margin-left: calc((var(--esp-7) - var(--anel-afastamento) + var(--numero-metade)) * -1); }
+    .pilar--3 { grid-column: 2; grid-row: 2; margin-top: calc(var(--anel-afastamento) - var(--numero-metade) - var(--esp-6)); }
+    .oferta__grade { grid-template-columns: 0.9fr 1.1fr 0.9fr; }
+    .faq-secao__grade { column-gap: var(--esp-9); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    .js [data-entrada] { opacity: 1; transform: none; filter: none; }
+    .js [data-grafico] .grafico__linha { stroke-dashoffset: 0; }
+    .js [data-grafico] .grafico__area, .js [data-grafico] .grafico__ponto { opacity: 1; }
+}
+
+/* ==================== SEMENTINHAS · ajustes da marca e blocos montados a partir do modelo ==================== */
+h1, h2, h3, .caixa-preco__valor strong { font-weight: 800; letter-spacing: -.01em; }
+.marca--selo .marca__nome { display: inline-flex; padding: .35rem .7rem; border-radius: var(--raio-redondo); background: var(--cor-fundo-claro); }
+.marca__selo { display: block; width: auto; height: 2.4rem; }
+.caixa-preco .marca--selo { display: flex; justify-content: center; }
+.caixa-preco .marca__selo { height: 3.6rem; }
+.hero__titulo { max-width: 19ch; font-size: clamp(2rem, 1.35rem + 2.6vw, 3.4rem); line-height: 1.08; }
+.hero__subtitulo { max-width: 40ch; }
+.hero__prova p { font-size: var(--fs-corpo); }
+.card-beneficio h3 { margin-top: var(--esp-3); }
+.texto-corrido .container, .casa-planta__texto, .especialista__texto { display: grid; gap: var(--esp-4); }
+.texto-corrido p { font-size: var(--fs-lead); color: var(--cor-texto-suave); }
+.texto-corrido p.texto-corrido__abre { font-family: var(--fonte-titulo); font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.3rem); font-weight: 800; color: var(--cor-texto); line-height: 1.15; }
+.texto-corrido__fecha strong { color: var(--cor-texto); background: linear-gradient(transparent 62%, color-mix(in srgb, var(--cor-principal) 55%, transparent) 62%); }
+.casa-planta__texto { margin-top: var(--esp-5); color: var(--cor-texto-claro-suave); font-size: var(--fs-lead); }
+.casa-planta__citacao { margin-block: var(--esp-3); font-family: var(--fonte-titulo); font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.2rem); line-height: 1.2; color: var(--cor-texto-claro); }
+.casa-planta__citacao strong { color: var(--cor-principal); }
+.comunidade--uma .comunidade__grade { margin-top: 0; }
+.comunidade__imagem { width: 100%; height: auto; border-radius: 1.25rem; box-shadow: 0 1rem 2.5rem rgb(31 77 58 / .12); }
+.bloco-comunidade .titulo-secao { font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.5rem); }
+.bloco-comunidade [data-campo] p { margin-top: var(--esp-3); }
+.comunidade__frase { font-size: var(--fs-lead); color: var(--cor-texto); }
+.card-tecnica { aspect-ratio: auto; display: flex; flex-direction: column; background: var(--cor-fundo-card); border: 1px solid var(--cor-linha-escura); }
+.card-tecnica img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.card-tecnica .card-tecnica__nome { position: static; flex: 1; padding: var(--esp-4); background: none; font-size: 1rem; line-height: 1.35; font-weight: 700; }
+.card-tecnica__nome small { font-size: .85rem; color: var(--cor-principal); }
+.tecnicas__fecho { font-family: var(--fonte-titulo); font-size: clamp(1.25rem, 1rem + 1vw, 1.6rem); font-weight: 800; color: var(--cor-texto-claro); }
+.provas--dentro { padding-top: 0; }
+.provas--dentro .provas__grade { grid-template-columns: 1fr; gap: var(--esp-5); }
+.provas--dentro .provas__grade img { width: 100%; height: auto; border-radius: 1rem; background: #fff; box-shadow: 0 1.2rem 3rem rgb(0 0 0 / .3); }
+.provas__volumes { display: grid; gap: var(--esp-4); max-width: 62ch; margin: var(--esp-7) auto 0; color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); }
+.provas__volumes strong { color: var(--cor-principal); }
+.caixa-preco { position: relative; }
+.caixa-preco__selo { position: absolute; top: 0; left: 50%; translate: -50% -50%; text-transform: uppercase; letter-spacing: .06em; }
+.caixa-preco__de { margin-bottom: var(--esp-2); color: var(--cor-texto-claro-suave); text-align: center; }
+.caixa-preco__avulso { margin-top: var(--esp-4); color: var(--cor-texto-claro-suave); font-size: var(--fs-pequeno); text-align: center; }
+.caixa-preco__avulso a { color: var(--cor-principal); text-underline-offset: 3px; }
+.marcador { padding: 0 .3em; border-radius: .3em; background: color-mix(in srgb, var(--cor-principal) 30%, transparent); color: inherit; font-weight: 700; }
+.comprei__passos { display: grid; gap: var(--esp-4); margin: var(--esp-7) 0 0; padding: 0; list-style: none; }
+.comprei .card-recurso { display: flex; align-items: center; gap: var(--esp-4); padding: var(--esp-4) var(--esp-5); border: 1px solid var(--cor-fio-quente); border-radius: 1rem; background: var(--cor-fundo-branco); color: var(--cor-texto); }
+.comprei .icone-redondo { flex: none; font-family: var(--fonte-titulo); font-size: 1.25rem; font-weight: 800; color: var(--cor-principal); }
+.card-contato__acao { display: inline-block !important; margin-top: var(--esp-3) !important; padding: .4em 1em; border-radius: var(--raio-redondo); background: #25D366; color: #0B3B1E !important; font-weight: 800; }
+.faq__cta { margin-top: var(--esp-6); }
+.fecho__frase { font-family: var(--fonte-titulo); font-size: clamp(1.6rem, 1.2rem + 1.8vw, 2.5rem); font-weight: 800; line-height: 1.2; color: var(--cor-texto); }
+.fecho__frase em { font-style: normal; }
+.fecho__assinatura { margin-top: var(--esp-5); color: var(--cor-texto-suave); font-size: var(--fs-lead); }
+@media (min-width: 900px) { .provas--dentro .provas__grade { grid-template-columns: repeat(3, 1fr); } .comprei__passos { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1024px) {
+    .hero__imagem { display: block; position: absolute; right: max(0px, calc((100vw - 1440px) / 2)); top: 50%; width: min(47vw, 740px); translate: 0 -46%; }
+    .hero__imagem img { aspect-ratio: auto; height: auto; }
+    .hero__imagem::after { display: none; }
+    .hero__conteudo { width: 100%; }
+    .hero__conteudo > * { max-width: min(46vw, 36rem); }
+    .hero__titulo { font-size: clamp(2.2rem, 1.2rem + 1.9vw, 3.1rem); }
+}
+@media (max-width: 1023px) { .hero__conteudo { margin-top: -1.25rem; } .hero__imagem img { aspect-ratio: 1152 / 860; } }
+.caixa-preco__avulso a { display: inline-block; padding-block: .7rem; margin-block: -.7rem; }
+
+/* ==================== PALETA KIDS CHEIA (pedido do dono em 2026-12-09: "siga a paleta de cores do kids"; ref. Marca/Identidade-Sementinhas-da-Palavra.md) ====================
+   Blocos cheios nas cores da linha (coral, menta, lavanda, sol), alternados com creme, como nas capas dos e-books.
+   Texto sempre tinta #1D1A16 sobre as cores (contraste: coral 6,0 · menta 8,1 · lavanda 5,8 · sol 11,1; branco não passa).
+   Botão de compra coral com texto tinta; nas faixas coral, botão sol. Título colorido sobre creme: coral escuro #D9533E ou
+   lavanda escura #7A68C4, só em letra grande. Bolinhas, estrelas e faixa de 4 cores das capas. Floresta só no selo. */
+:root {
+    --k-coral: #F2705B; --k-menta: #5CC3A6; --k-lavanda: #9B8BD6; --k-sol: #F7C948;
+    --k-creme: #FBF7EE; --k-tinta: #1D1A16; --k-coral-escuro: #D9533E; --k-lavanda-escura: #7A68C4;
+    --cor-principal: #F7C948; --cor-cta: #F2705B; --cor-sobre-cta: #1D1A16; --cor-sobre-principal: #1D1A16;
+    --cor-fundo-claro: #FBF7EE; --cor-texto: #1D1A16; --cor-texto-suave: #4A453D;
+    --k-faixa4: linear-gradient(90deg, var(--k-coral) 0 25%, var(--k-menta) 25% 50%, var(--k-lavanda) 50% 75%, var(--k-sol) 75% 100%);
+    /* confete das capas: bolinhas e estrelas nas 4 cores (para o creme) e em branco e tinta (para os blocos coloridos) */
+    --k-confete: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Ccircle cx='24' cy='30' r='7' fill='%23F2705B'/%3E%3Ccircle cx='150' cy='18' r='5' fill='%235CC3A6'/%3E%3Ccircle cx='196' cy='120' r='8' fill='%239B8BD6'/%3E%3Ccircle cx='60' cy='176' r='5' fill='%23F7C948'/%3E%3Ccircle cx='120' cy='200' r='4' fill='%23F2705B'/%3E%3Cpath transform='translate(80 60) scale(1.3)' fill='%23F7C948' d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z'/%3E%3Cpath transform='translate(150 150)' fill='%239B8BD6' d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z'/%3E%3Cpath transform='translate(8 100) scale(.8)' fill='%235CC3A6' d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z'/%3E%3C/svg%3E");
+    --k-confete-claro: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Ccircle cx='24' cy='30' r='7' fill='%23fff' fill-opacity='.8'/%3E%3Ccircle cx='150' cy='18' r='5' fill='%231D1A16' fill-opacity='.25'/%3E%3Ccircle cx='196' cy='120' r='8' fill='%23fff' fill-opacity='.7'/%3E%3Ccircle cx='60' cy='176' r='5' fill='%23fff' fill-opacity='.8'/%3E%3Ccircle cx='120' cy='200' r='4' fill='%231D1A16' fill-opacity='.25'/%3E%3Cpath transform='translate(80 60) scale(1.3)' fill='%23fff' fill-opacity='.85' d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z'/%3E%3Cpath transform='translate(150 150)' fill='%23fff' fill-opacity='.7' d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z'/%3E%3Cpath transform='translate(8 100) scale(.8)' fill='%231D1A16' fill-opacity='.2' d='M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.2l7.1-.6z'/%3E%3C/svg%3E");
+}
+body { background: var(--k-creme); color: var(--k-tinta); }
+h1, h2, h3, .titulo-secao, .especialista__nome, .card-contato strong { color: var(--k-tinta); font-weight: 800; }
+.painel-escuro, .hero {
+    --cor-texto-claro: var(--k-tinta); --cor-texto-claro-suave: var(--k-tinta); --cor-texto-creme: var(--k-tinta);
+    --cor-linha-escura: rgb(29 26 22 / .16);
+    color: var(--k-tinta);
+}
+/* Blocos cheios, com a faixa de 4 cores em cima (como a borda das capas) */
+.painel-escuro { background: var(--k-faixa4) top / 100% 10px no-repeat, var(--painel-fundo, var(--k-menta)); }
+.painel-escuro::before, .painel-escuro--brilho-baixo::before {
+    background: var(--k-confete-claro) right -30px top 18px / 110px no-repeat;
+    opacity: 1;
+}
+@media (min-width: 1024px) {
+    .painel-escuro::before, .painel-escuro--brilho-baixo::before { background: var(--k-confete-claro) left 1.5% top 28px / 180px no-repeat, var(--k-confete-claro) right 1.5% bottom 20px / 200px no-repeat; }
+}
+.painel--coral { --painel-fundo: var(--k-coral); }
+.painel--menta { --painel-fundo: var(--k-menta); }
+.painel--lavanda { --painel-fundo: var(--k-lavanda); }
+.painel--sol { --painel-fundo: var(--k-sol); }
+
+/* Topo creme com confete e faixa de 4 cores embaixo */
+.hero, .hero[data-hero-desfoque] {
+    background: var(--k-creme);
+}
+.hero__imagem::after { background: linear-gradient(transparent, var(--k-creme)); }
+.hero__prova strong { color: var(--k-tinta); background: linear-gradient(transparent 58%, var(--k-sol) 58%); }
+.cabecalho.esta-rolado { background: rgb(251 247 238 / .95); box-shadow: 0 1px 0 rgb(29 26 22 / .08); }
+.marca--selo .marca__nome { background: #fff; }
+
+/* Destaque dos títulos: sobre creme, coral escuro (só letra grande); sobre as cores, tinta com marca-texto branco */
+.titulo-secao em, .hero em, .fecho__frase em { font-style: normal; color: var(--k-coral-escuro); }
+.painel-escuro .titulo-secao em, .casa-planta__citacao strong {
+    color: var(--k-tinta); background: none; text-decoration: underline; text-decoration-color: #fff; text-decoration-thickness: .16em; text-underline-offset: .14em; text-decoration-skip-ink: none;
+}
+.casa-planta__citacao { color: var(--k-tinta); }
+
+/* Botões de compra: coral com texto tinta; nas faixas coral, sol */
+.botao, .painel-escuro .botao, .hero .botao, .botao--claro {
+    --botao-fundo: var(--k-coral); --botao-texto: var(--k-tinta); --botao-brilho: rgb(255 255 255 / .45);
+}
+.painel--coral .botao { --botao-fundo: var(--k-sol); }
+.painel--lavanda .botao, .painel--sol .botao { box-shadow: 0 .5rem 0 rgb(29 26 22 / .85); }
+.botao { font-weight: 800; }
+.botao__seta { --seta-circulo: var(--k-tinta); --seta-icone: var(--k-creme); }
+.botao:focus-visible { outline-color: var(--k-tinta); }
+
+/* Ícones e cards */
+.icone-redondo { background: var(--k-coral); color: var(--k-tinta); box-shadow: 0 6px 16px rgb(29 26 22 / .1); }
+.card-beneficio { background: #fff; border-color: rgb(29 26 22 / .08); }
+.card-beneficio::after { background: var(--k-faixa4); box-shadow: none; }
+.card-beneficio:nth-child(2) .icone-redondo { background: var(--k-menta); }
+.card-beneficio:nth-child(3) .icone-redondo { background: var(--k-lavanda); }
+.comprei .icone-redondo, .icone-redondo--destaque { background: var(--k-sol); color: var(--k-tinta); }
+.comprei .card-recurso:nth-child(2) .icone-redondo { background: var(--k-menta); }
+.comprei .card-recurso:nth-child(3) .icone-redondo { background: var(--k-lavanda); }
+.comprei .card-recurso { border-color: rgb(29 26 22 / .12); }
+
+.texto-corrido__fecha strong { color: var(--k-tinta); background: linear-gradient(transparent 60%, var(--k-sol) 60%); }
+.texto-corrido p.texto-corrido__abre { color: var(--k-tinta); }
+.para-quem { background: var(--k-faixa4) top / 100% 10px no-repeat, var(--k-confete-claro) right -30px bottom 10px / 110px no-repeat, var(--k-menta); border-radius: var(--raio-grande); color: var(--k-tinta); }
+.para-quem .titulo-secao em { color: var(--k-tinta); background: none; text-decoration: underline; text-decoration-color: #fff; text-decoration-thickness: .16em; text-underline-offset: .14em; }
+.para-quem p, .para-quem li, .para-quem span { color: var(--k-tinta); }
+.para-quem .caixa-marcar__quadro { background: #fff; }
+.para-quem__barra span { background: rgb(255 255 255 / .5); }
+.para-quem__barra span::after { background: var(--k-tinta); }
+
+.card-tecnica { background: #fff; border: 1px solid rgb(29 26 22 / .1); box-shadow: 0 .6rem 1.6rem rgb(29 26 22 / .12); }
+.card-tecnica .card-tecnica__nome { color: var(--k-tinta); }
+.card-tecnica__nome small { color: var(--k-lavanda-escura); font-weight: 800; }
+.card-tecnica:nth-child(4n+1) { border-top: 8px solid var(--k-coral); }
+.card-tecnica:nth-child(4n+2) { border-top: 8px solid var(--k-menta); }
+.card-tecnica:nth-child(4n+3) { border-top: 8px solid var(--k-sol); }
+.card-tecnica:nth-child(4n+4) { border-top: 8px solid var(--k-lavanda); }
+.tecnicas__seta { background: #fff; color: var(--k-tinta); border-color: rgb(29 26 22 / .2); }
+.tecnicas__seta:hover { background: var(--k-sol); }
+.tecnicas__fecho { color: var(--k-tinta); }
+.provas--dentro .provas__grade img { box-shadow: 0 1rem 2.4rem rgb(29 26 22 / .2); }
+.provas__volumes, .provas__volumes strong { color: var(--k-tinta); }
+
+.caixa-preco { background: #fff; border: 3px solid var(--k-coral); box-shadow: 0 .6rem 0 var(--k-tinta); }
+.caixa-preco__chamada span { background: var(--k-sol); border-color: rgb(29 26 22 / .12); color: var(--k-tinta); }
+.caixa-preco .marca--selo .marca__nome { background: none; }
+.caixa-preco__valor strong { color: var(--k-tinta); }
+.caixa-preco__avulso a { color: var(--k-tinta); text-decoration-color: var(--k-coral); text-decoration-thickness: 2px; }
+.preco-riscado { color: #4A453D; }
+.lista-oferta svg { color: var(--k-tinta); }
+.garantia__selo .texto-circulo, .garantia__selo-miolo { color: var(--k-tinta); }
+.marcador { background: #fff; color: var(--k-tinta); }
+
+.card-contato { background: #fff; border: 1px solid rgb(29 26 22 / .12); color: var(--k-tinta); }
+.card-contato:hover { border-color: var(--k-tinta); }
+.card-contato__icone { background: #25D366; color: var(--k-tinta); }
+.faq summary, .faq summary::after { color: var(--k-tinta); }
+.especialista__rede { background: var(--k-coral); color: var(--k-tinta); }
+.especialista__rede:hover { background: var(--k-sol); }
+.fecho { background: var(--k-confete) left 4% top 20px / 150px no-repeat, var(--k-confete) right 4% bottom 20px / 150px no-repeat, var(--k-creme); }
+.fecho__assinatura { color: #4A453D; }
+.rodape { background: var(--k-faixa4) top / 100% 8px no-repeat, var(--k-creme); color: #4A453D; }
+@media (min-width: 1024px) { .hero, .hero[data-hero-desfoque] { background: var(--k-confete) left -60px top 60px / 160px no-repeat, var(--k-creme); } .hero__imagem img { -webkit-mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 72% 72% at 50% 50%, #000 62%, transparent 100%); } }
+
+/* ==================== TOPO COM A FOTO DA FAMÍLIA (pedido do dono em 2026-12-09: "coloque essa foto de fundo com efeito na primeira dobra") ====================
+   Celular: foto recortada nas crianças no alto, degradê para o creme embaixo, texto sobre o creme e as capas logo abaixo do botão.
+   Computador: foto à direita, que some em degradê creme do lado do texto, com um véu lavanda e coral bem leve; zoom lento (desligado com movimento reduzido).
+   Os recortes (img/hero-familia*.webp) param acima do livro verde e da caneca da foto original, então eles não aparecem em nenhum tamanho. */
+.hero__foto { position: relative; overflow: hidden; }
+.hero__foto img { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 577; object-fit: cover; animation: hero-zoom 22s ease-in-out infinite alternate; transform-origin: 55% 40%; }
+.hero__foto::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(160deg, rgb(155 139 214 / .22), transparent 45%, rgb(242 112 91 / .14)); }
+.hero__foto::after { content: ""; position: absolute; inset: auto 0 0; height: 38%; z-index: 1; pointer-events: none; background: linear-gradient(rgb(251 247 238 / 0), var(--k-creme)); }
+@keyframes hero-zoom { from { transform: scale(1); } to { transform: scale(1.07); } }
+@media (prefers-reduced-motion: reduce) { .hero__foto img { animation: none; } }
+.hero .hero__conteudo { margin-top: 0; padding-top: var(--esp-5); }
+.hero .hero__imagem { position: static; width: min(100%, 340px); margin-top: var(--esp-6); translate: none; }
+.hero .hero__imagem::after { display: none; }
+.hero .hero__imagem img { aspect-ratio: auto; height: auto; -webkit-mask-image: none; mask-image: none; border-radius: var(--raio-medio, 16px); }
+@media (min-width: 1024px) {
+    /* A foto começa onde a coluna do texto termina e mantém a proporção do recorte (sem cortar as capas nem as crianças) */
+    .hero .hero__foto { position: absolute; inset: 50% 0 auto auto; translate: 0 -50%; z-index: 0;
+        width: calc(100% - max(3.2vw, (100% - 1214px) / 2) - min(36vw, 33rem)); aspect-ratio: 1252 / 860;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 28%), linear-gradient(transparent 0, #000 18%, #000 82%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image: linear-gradient(90deg, transparent 0, #000 28%), linear-gradient(transparent 0, #000 18%, #000 82%, transparent 100%);
+        mask-composite: intersect; }
+    .hero .hero__foto img { width: 100%; height: 100%; aspect-ratio: auto; object-position: 50% 50%; }
+    .hero .hero__foto::before { background: linear-gradient(90deg, rgb(251 247 238 / .35), transparent 30%), linear-gradient(200deg, rgb(155 139 214 / .2), transparent 40%, rgb(242 112 91 / .16)); }
+    .hero .hero__foto::after { display: none; }
+    .hero .hero__conteudo { position: relative; z-index: 1; padding-top: calc(var(--cabecalho-altura) + var(--esp-6)); padding-bottom: var(--esp-8); }
+    .hero .hero__conteudo > * { max-width: min(36vw, 33rem); }
+    .hero .hero__conteudo > .hero__compra { display: flex; flex-wrap: nowrap; align-items: center; column-gap: var(--esp-4); max-width: none; }
+    .hero .hero__acao { flex: 0 1 22.5rem; }
+    .hero .hero__imagem { width: clamp(170px, 15vw, 230px); margin-top: var(--esp-5); flex: none; }
+}
+
+/* ==================== TOPO COM A FAMÍLIA INTEIRA (2026-12-09: o dono não aprovou o pai cortado) ====================
+   A foto vai inteira no alto da dobra, sem cortar ninguém, e some em creme só na borda de baixo (e nas laterais quando não ocupa a largura toda).
+   No computador e no tablet o texto vem logo abaixo, em duas colunas: rótulo e headline à esquerda; sub, botão e preço à direita.
+   A largura da foto acompanha a altura da tela para o botão caber na primeira dobra. */
+.hero__foto img { aspect-ratio: 1600 / 818; animation-name: hero-zoom-leve; transform-origin: 50% 50%; }
+@keyframes hero-zoom-leve { from { transform: scale(1); } to { transform: scale(1.03); } }
+.hero__foto::after { height: 22%; }
+@media (min-width: 768px) {
+    .hero, .hero[data-hero-desfoque] { display: block; min-height: 0; }
+    .hero .hero__foto { position: relative; inset: auto; translate: none; z-index: 0; margin-inline: auto;
+        width: clamp(min(100%, 640px), calc((100vh - 250px) * 1.955), min(100%, 1400px)); aspect-ratio: 1600 / 818;
+        -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%), linear-gradient(#000 80%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%), linear-gradient(#000 80%, transparent 100%);
+        mask-composite: intersect; }
+    .hero .hero__foto img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 50%; }
+    .hero .hero__foto::before { background: linear-gradient(200deg, rgb(155 139 214 / .16), transparent 40%, rgb(242 112 91 / .1)); }
+    .hero .hero__foto::after { display: none; }
+    .hero .hero__conteudo { margin-top: 0; padding-top: var(--esp-4); padding-bottom: var(--esp-7);
+        display: grid; grid-template-columns: 1.15fr 1fr; column-gap: clamp(1.5rem, 4vw, 4rem); align-items: start;
+        grid-template-areas: "chapeu sub" "titulo sub" "titulo compra"; }
+    .hero .hero__conteudo > * { max-width: none; }
+    .hero .hero__chapeu { grid-area: chapeu; }
+    .hero .hero__titulo { grid-area: titulo; margin-top: var(--esp-2); font-size: clamp(1.9rem, 1rem + 2.1vw, 3rem); max-width: 20ch; }
+    .hero .hero__subtitulo { grid-area: sub; margin-top: 0; max-width: 40ch; }
+    .hero .hero__compra { grid-area: compra; }
+    .hero .hero__compra .botao { margin-top: var(--esp-4); }
+    .beneficios { padding-top: var(--esp-5); }
+    .beneficios__grade { margin-top: 0; }
+}
+
+/* --- Grade dos 6 passos com selos numerados (2026-12-09) --- */
+.passos6 { margin-top: var(--esp-7); }
+.passos6__grade { display: grid; gap: 1.75rem 1.25rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 640px) { .passos6__grade { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .passos6__grade { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.passo6 { position: relative; background: #fff; border: 1px solid rgb(29 26 22 / .1); border-radius: 22px; padding: 2.1rem 1.5rem 1.4rem; box-shadow: 0 6px 18px rgb(29 26 22 / .05); }
+.passo6__num { position: absolute; top: -14px; left: 1.25rem; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 11px; background: var(--c); color: var(--k-tinta); font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.15rem; transform: rotate(-6deg); box-shadow: 0 4px 10px rgb(29 26 22 / .15); }
+.passo6 h3 { margin: 0 0 .4rem; font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.3rem; line-height: 1.15; color: var(--k-tinta); }
+.passo6 p { margin: 0; font-size: 1rem; line-height: 1.55; color: var(--k-tinta-suave); }
+.passos6__pilulas { list-style: none; padding: 0; margin: 1.75rem 0 0; display: flex; flex-wrap: wrap; gap: .75rem; }
+.passos6__pilulas li { background: #fff; border: 1px solid rgb(29 26 22 / .1); border-radius: 999px; padding: .7rem 1.2rem; font-weight: 700; font-size: .95rem; color: var(--k-tinta); }
+/* --- O que vem no kit (2026-12-09) --- */
+.kit__grade { display: grid; gap: var(--esp-6); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 960px) { .kit__grade { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.kit__rotulo { margin: 0 0 .5rem; font-weight: 800; color: var(--k-tinta); }
+.kit__lista { list-style: none; padding: 0; margin: var(--esp-5) 0 0; display: grid; gap: .75rem; }
+.kit__item { display: flex; gap: 1rem; align-items: flex-start; background: #fff; border: 1px solid rgb(29 26 22 / .1); border-radius: 16px; padding: 1rem 1.15rem; }
+.kit__item h3 { margin: 0 0 .2rem; font-size: 1.02rem; font-weight: 800; color: var(--k-tinta); line-height: 1.3; }
+.kit__item p { margin: 0; font-size: .95rem; line-height: 1.5; color: var(--k-tinta-suave); }
+.kit__icone { flex: none; width: 34px; height: 34px; border-radius: 9px; background: var(--k-sol); color: var(--k-tinta); display: grid; place-items: center; font-weight: 800; font-family: "Baloo 2", system-ui, sans-serif; font-size: 1.05rem; }
+.kit__icone svg { width: 18px; height: 18px; }
+.kit__fotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.kit__foto { margin: 0; }
+.kit__foto img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 12px; background: #fff; border: 1px solid rgb(29 26 22 / .12); box-shadow: 0 6px 18px rgb(29 26 22 / .08); display: block; }
+.kit__foto figcaption { margin-top: .45rem; font-size: .9rem; font-weight: 700; color: var(--k-tinta); }
+/* --- As 30 histórias (2026-12-09) --- */
+.historias30__rotulo { color: inherit; }
+.historias30__grade { display: grid; gap: 1.25rem; grid-template-columns: minmax(0,1fr); margin-top: var(--esp-6); }
+@media (min-width: 900px) { .historias30__grade { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+.vol { background: #fff; color: var(--k-tinta); border-radius: 22px; padding: 1.25rem 1.25rem 1.5rem; box-shadow: 0 10px 30px rgb(29 26 22 / .12); }
+.vol img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid rgb(29 26 22 / .1); }
+.vol h3 { margin: 1.1rem 0 .15rem; font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.3rem; color: var(--k-tinta); }
+.vol__sub { margin: 0 0 1rem; color: var(--k-tinta-suave); font-size: .95rem; }
+.vol__lista { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 1.25rem; }
+@media (max-width: 420px) { .vol__lista { columns: 1; } }
+.vol__lista li { break-inside: avoid; display: flex; gap: .6rem; padding: .35rem 0; font-size: .95rem; color: var(--k-tinta); }
+.vol__lista b { min-width: 1.6rem; color: var(--c); font-weight: 800; }
+/* --- Memórias e gerações (2026-12-09) --- */
+.geracoes__rotulo { margin: 0 0 .5rem; font-weight: 800; color: var(--k-coral-escuro); }
+.geracoes__texto p { margin: 0 0 1rem; color: var(--k-tinta-suave); font-size: 1.05rem; line-height: 1.6; }
+.geracoes__texto strong { color: var(--k-tinta); }
+.geracoes__trilha { display: flex; align-items: flex-start; justify-content: center; gap: 1rem; margin-top: var(--esp-6); text-align: center; }
+.geracoes__trilha > i { flex: 0 1 60px; margin-top: 30px; border-top: 3px dashed rgb(29 26 22 / .18); }
+.geracoes__passo { flex: 0 1 190px; }
+.geracoes__passo span { display: block; width: 56px; height: 56px; margin: 0 auto .8rem; border-radius: 16px; background: var(--c); transform: rotate(-6deg); box-shadow: 0 6px 14px rgb(29 26 22 / .14); }
+.geracoes__passo h3 { margin: 0; font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.1rem; color: var(--k-tinta); line-height: 1.2; }
+.geracoes__passo p { margin: .2rem 0 0; font-size: .88rem; color: var(--k-tinta-suave); }
+@media (max-width: 560px) { .geracoes__trilha > i { flex-basis: 16px; } .geracoes__passo h3 { font-size: .98rem; } }
+.geracoes__grande { margin: var(--esp-6) 0 var(--esp-4); font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.05; color: var(--k-tinta); }
+.geracoes__versiculo { margin: 0 auto var(--esp-5); max-width: 40rem; }
+.geracoes__versiculo p { margin: 0; font-style: italic; color: var(--k-tinta-suave); }
+.geracoes__versiculo cite { display: block; margin-top: .5rem; font-style: normal; font-weight: 800; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: var(--k-coral-escuro); }
+/* --- Um dia, seus filhos (2026-12-09) --- */
+.legado { background: none; }
+.legado p { color: var(--k-tinta-suave); line-height: 1.6; margin: 0 0 1rem; }
+.legado__abre { margin-top: 1rem !important; }
+.legado__lista { list-style: none; padding: 0; margin: var(--esp-5) auto; display: grid; gap: .7rem; justify-items: center; }
+.legado__lista li { background: #fff; border-left: 4px solid var(--k-coral); border-radius: 10px; padding: .75rem 1.2rem; font-weight: 800; color: var(--k-tinta); box-shadow: 0 4px 12px rgb(29 26 22 / .06); }
+.legado__lista li:nth-child(2) { transform: translateX(10px); }
+.legado__lista li:nth-child(3) { transform: translateX(14px); }
+.legado__frase { margin-top: var(--esp-5) !important; font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: clamp(1.3rem, 3vw, 1.7rem); color: var(--k-coral-escuro) !important; }
+/* --- 3 opções de compra (2026-12-09) --- */
+.planos { display: grid; gap: 1.5rem; grid-template-columns: minmax(0,1fr); margin-top: var(--esp-6); }
+@media (min-width: 960px) { .planos { grid-template-columns: 1fr 1.12fr 1fr; align-items: center; } }
+@media (max-width: 959px) { .plano--destaque { order: -1; } }
+.plano { max-width: 26rem; width: 100%; margin-inline: auto; padding: var(--esp-5) var(--esp-4); }
+.plano:not(.plano--destaque) { border-width: 2px; border-color: rgb(29 26 22 / .18); box-shadow: 0 .4rem 0 rgb(29 26 22 / .25); }
+.plano__capa { width: 100%; max-width: 15rem; height: auto; margin: 0 auto; border-radius: 8px; border: 1px solid rgb(29 26 22 / .1); display: block; }
+.plano:not(.plano--destaque) .caixa-preco__valor strong { font-size: clamp(2.6rem, 5vw, 3.2rem); }
+.botao--contorno { background: #fff !important; color: var(--k-tinta) !important; border: 2px solid var(--k-tinta); box-shadow: none !important; }
+.planos__titulo-lista { margin: var(--esp-7) 0 var(--esp-4); text-align: center; font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.5rem; color: var(--k-tinta); }
+.planos__lista { display: grid; gap: .9rem 2rem; grid-template-columns: minmax(0,1fr); max-width: 60rem; margin-inline: auto; }
+@media (min-width: 760px) { .planos__lista { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+
+/* ==================== REVISÃO VISUAL DA PÁGINA (2026-12-09, pedido do dono: "revise agora todo o layout... visão amigável, gere desejo") ====================
+   Só layout: nenhuma palavra da copy mudou. Topo e cores aprovados ficam como estão; aqui entram ritmo, alternância de blocos,
+   rótulos, espaçamentos, contraste AA e as variáveis --k-* no lugar das cores escritas à mão.
+   Ordem dos fundos: creme (topo) · lavanda (Pare e pense) · creme (números) · coral (igreja e família) · creme (ministério do lar)
+   · sol (encontro semanal) · menta (kit e 30 histórias) · creme (memórias) · lavanda (legado) · sol (oferta e garantia)
+   · creme (comprei) · coral (perguntas) · creme (fecho). Blocos coloridos vizinhos ganham um respiro creme entre eles. */
+:root { --k-tinta-suave: #4A453D; }
+.painel-escuro + .painel-escuro { margin-top: var(--esp-4); }
+
+/* Rótulo das seções: a mesma pílula em todas */
+.texto-corrido p.texto-corrido__abre:has(+ .titulo-secao), .kit__rotulo, .geracoes__rotulo {
+    display: inline-block; justify-self: start; width: fit-content; margin: 0 0 var(--esp-3); padding: .3rem .95rem; border-radius: 999px;
+    background: #fff; color: var(--k-tinta); font-family: var(--fonte-titulo); font-weight: 800; font-size: .95rem; line-height: 1.4; letter-spacing: .01em;
+    box-shadow: 0 3px 0 rgb(29 26 22 / .12); }
+.centro > .texto-corrido__abre:has(+ .titulo-secao), .centro .geracoes__rotulo { justify-self: center; }
+.geracoes__rotulo { background: var(--k-sol); }
+
+/* Títulos de seção do mesmo tamanho */
+.secao .titulo-secao { font-size: clamp(1.8rem, 1.3rem + 1.8vw, 2.75rem); line-height: 1.12; }
+.hero .hero__titulo { font-size: clamp(1.9rem, 1rem + 2.1vw, 3rem); }
+
+/* 2 · Pare e pense: texto à esquerda, foto da família ao lado */
+.pense__grade { display: grid; gap: var(--esp-6); align-items: start; }
+.pense__texto { display: grid; gap: var(--esp-4); }
+.pense .titulo-secao { margin: 0; }
+.pense p { color: var(--k-tinta); }
+.pense__foto { margin: 0; }
+.pense__foto img { display: block; width: 100%; height: auto; border-radius: var(--raio-grande); border: 6px solid #fff; box-shadow: 0 .8rem 2rem rgb(29 26 22 / .18); transform: rotate(-1.5deg); }
+@media (min-width: 960px) {
+    .pense__grade { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: var(--esp-8); }
+    .pense__foto { order: 2; position: sticky; top: calc(var(--cabecalho-altura) + var(--esp-5)); }
+}
+.texto-corrido__fecha strong, .painel-escuro .texto-corrido__fecha strong { background: linear-gradient(transparent 60%, rgb(255 255 255 / .7) 60%); }
+.painel-escuro .texto-corrido p.texto-corrido__fecha { color: var(--k-tinta); }
+
+/* 3 · Números: cartões mais perto do texto de cima */
+.beneficios { padding-top: var(--esp-7); }
+
+/* 3B · Ministério do lar: texto no tamanho do resto da página */
+.bloco-comunidade p, .bloco-comunidade [data-campo] p { font-size: var(--fs-lead); color: var(--k-tinta-suave); max-width: 46ch; }
+
+/* 4 · Encontro semanal, agora num bloco sol */
+.painel-escuro .para-quem { background: none; border-radius: 0; }
+.para-quem__conteudo { display: grid; gap: var(--esp-4); }
+.para-quem__conteudo p { color: var(--k-tinta); }
+.para-quem .titulo-secao em { text-decoration-color: #fff; }
+.passos6__pilulas { justify-content: center; }
+.passo6 { padding-top: 2.4rem; }
+
+/* 5 e 6 · Kit e 30 histórias (bloco menta) */
+.kit__icone { background: var(--k-sol); }
+.kit__item:nth-child(4n+2) .kit__icone { background: var(--k-coral); }
+.kit__item:nth-child(4n+3) .kit__icone { background: var(--k-lavanda); }
+.kit__item:nth-child(4n+4) .kit__icone { background: var(--k-menta); }
+@media (min-width: 960px) { .kit__fotos { position: sticky; top: calc(var(--cabecalho-altura) + var(--esp-5)); } }
+.kit__foto img { border: 4px solid #fff; }
+.kit .tecnicas__cta { margin-top: var(--esp-6); }
+.secao.kit { padding-bottom: var(--esp-6); }
+.secao.historias30 { padding-top: var(--esp-6); }
+.historias30 .titulo-secao { max-width: 22ch; }
+.vol__lista b { flex: none; min-width: 1.9rem; height: 1.6rem; display: inline-grid; place-items: center; border-radius: 8px; background: var(--c); color: var(--k-tinta); font-size: .85rem; }
+.vol__lista li { align-items: center; }
+.vol__sub { color: var(--k-tinta-suave); }
+
+/* 8 · Memórias: página "Este caderno pertence a" ao lado do texto */
+.geracoes__intro { display: grid; gap: var(--esp-6); align-items: center; }
+.geracoes__intro .titulo-secao { margin: 0 0 var(--esp-4); }
+.geracoes__foto { margin: 0; max-width: 30rem; margin-inline: auto; }
+.geracoes__foto img { display: block; width: 100%; height: auto; border-radius: var(--raio-grande); background: #fff; box-shadow: 0 .8rem 2rem rgb(29 26 22 / .14); transform: rotate(2deg); }
+@media (min-width: 960px) { .geracoes__intro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); column-gap: var(--esp-8); } }
+.geracoes__texto p { color: var(--k-tinta-suave); font-size: var(--fs-lead); }
+.geracoes__trilha { margin-top: var(--esp-7); }
+.geracoes__versiculo cite { color: var(--k-tinta); }
+
+/* 8C · Legado (bloco lavanda) */
+.painel-escuro .legado { background: none; }
+.legado p, .legado .geracoes__versiculo p { color: var(--k-tinta); }
+.legado__frase { color: var(--k-tinta) !important; }
+.legado .titulo-secao { margin-bottom: var(--esp-3); }
+
+/* Oferta e garantia */
+.oferta__chamada p { max-width: 38rem; }
+.secao.oferta { padding-bottom: var(--esp-7); }
+.secao.garantia { padding-top: var(--esp-7); }
+.botao--contorno { border-width: 2px; }
+.planos__titulo-lista { font-size: clamp(1.4rem, 1.1rem + 1vw, 1.8rem); }
+
+/* Comprei, e agora? */
+.comprei .card-recurso span:last-child { font-size: 1rem; color: var(--k-tinta); }
+
+/* Rótulos que ficaram como texto comum: a mesma pílula */
+.casa-planta p.texto-corrido__abre, .para-quem p.texto-corrido__abre {
+    display: table; margin: 0 0 var(--esp-3); padding: .3rem .95rem; border-radius: 999px; background: #fff; color: var(--k-tinta);
+    font-family: var(--fonte-titulo); font-weight: 800; font-size: .95rem; line-height: 1.4; box-shadow: 0 3px 0 rgb(29 26 22 / .12); }
+.casa-planta p.texto-corrido__abre { margin-inline: auto; }
+.para-quem p.texto-corrido__abre { justify-self: start; }
+/* Confete do canto esquerdo menor, para não passar por cima do rótulo e do título */
+@media (min-width: 768px) {
+    .painel-escuro::before, .painel-escuro--brilho-baixo::before { background: var(--k-confete-claro) left -24px top 14px / 120px no-repeat, var(--k-confete-claro) right 1.5% bottom 20px / 200px no-repeat; }
+}
+
+/* ==================== FOTOS NOVAS DO DONO (2026-12-09) ==================== */
+/* Faixa de foto que se dissolve na cor do bloco (igreja e família, legado) */
+.foto-funde { margin: 0 auto var(--esp-6); max-width: 46rem; border-radius: var(--raio-grande) var(--raio-grande) 0 0; overflow: hidden; }
+.foto-funde img { display: block; width: 100%; height: auto; aspect-ratio: 1248 / 832; object-fit: cover;
+    -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 98%); mask-image: linear-gradient(to bottom, #000 55%, transparent 98%); }
+.casa-planta .foto-funde { margin-bottom: calc(var(--esp-6) * -1); position: relative; z-index: 0; }
+.casa-planta .foto-funde + .texto-corrido__abre { position: relative; z-index: 1; }
+.legado__foto { max-width: 52rem; margin-bottom: calc(var(--esp-5) * -1); padding-inline: var(--gutter); }
+.legado__foto img { border-radius: var(--raio-grande) var(--raio-grande) 0 0; }
+.legado > .container { position: relative; z-index: 1; }
+/* Foto emoldurada (encontro semanal) */
+.foto-moldura { margin: 0; }
+.foto-moldura img { display: block; width: 100%; height: auto; border-radius: var(--raio-grande); border: 6px solid #fff; box-shadow: 0 .8rem 2rem rgb(29 26 22 / .18); transform: rotate(-1.2deg); }
+.para-quem__intro { gap: var(--esp-5); }
+/* Memórias: recorte orgânico que se solta no creme */
+.geracoes__foto { max-width: 26rem; }
+.geracoes__foto img { aspect-ratio: 1; object-fit: cover; border-radius: 46% 54% 52% 48% / 52% 46% 54% 48%; transform: none; box-shadow: none; background: none;
+    -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 62%, transparent 72%); mask-image: radial-gradient(circle at 50% 50%, #000 62%, transparent 72%); }
+/* Fecho: a mesa pronta ao fundo, com véu creme no meio para a frase */
+.fecho--foto { position: relative; isolation: isolate; overflow: hidden; padding-block: clamp(6rem, 4rem + 8vw, 11rem); }
+.fecho--foto::before { display: none; }
+.fecho__fundo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.fecho--foto::after { content: ""; position: absolute; inset: 0; z-index: -1;
+    background: radial-gradient(ellipse 62% 70% at 50% 50%, rgb(251 247 238 / .95) 0%, rgb(251 247 238 / .9) 55%, rgb(251 247 238 / .45) 100%), linear-gradient(rgb(251 247 238) 0, transparent 14%, transparent 86%, rgb(251 247 238) 100%); }
+@media (max-width: 767px) { .fecho--foto::after { background: radial-gradient(ellipse 95% 60% at 50% 50%, rgb(251 247 238 / .95) 0%, rgb(251 247 238 / .9) 60%, rgb(251 247 238 / .5) 100%), linear-gradient(rgb(251 247 238) 0, transparent 12%, transparent 88%, rgb(251 247 238) 100%); } }
+/* Efeito: entrada com zoom suave (desligado com movimento reduzido) */
+.foto-zoom { overflow: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+    .js .foto-funde img, .js .foto-zoom img { transform: scale(1.08); transition: transform 1.6s var(--ease); }
+    .js .foto-funde.apareceu img, .js .apareceu .foto-zoom img, .js .foto-zoom.apareceu img { transform: scale(1); }
+    .js .foto-moldura.foto-zoom img { transform: rotate(-1.2deg) scale(1.06); }
+    .js .apareceu .foto-moldura.foto-zoom img { transform: rotate(-1.2deg); }
+}
+.foto-moldura.foto-zoom { overflow: visible; }
+
+/* Rótulos em destaque (2026-12-09, pedido do dono) */
+p.texto-corrido__abre, .kit__rotulo, .geracoes__rotulo {
+    display: inline-block; width: fit-content; border-radius: 999px; font-family: var(--fonte-titulo); font-weight: 800; line-height: 1.4;
+    background: var(--k-tinta) !important; color: var(--k-sol) !important; font-size: 1.1rem; padding: .5rem 1.3rem; letter-spacing: .02em;
+    border: 0; box-shadow: 0 4px 0 var(--k-coral); transform: rotate(-2deg); margin-bottom: var(--esp-4); }
+
+/* Destaques pedidos pelo dono (2026-12-09) */
+.destaque-cartao { background: #fff; border-left: 6px solid var(--k-coral); border-radius: 14px; padding: 1rem 1.25rem; box-shadow: 0 5px 0 rgb(29 26 22 / .18); font-size: 1.15rem; line-height: 1.5; }
+.destaque-cartao strong { color: var(--k-tinta); }
+.casa-planta__citacao { background: #fff; border-radius: 20px; padding: 1.25rem 1.5rem; box-shadow: 0 6px 0 var(--k-tinta); transform: rotate(-1deg); margin-block: var(--esp-5) !important; }
+.casa-planta__citacao strong { color: var(--k-tinta) !important; background: none !important; text-decoration: none !important; border: 0 !important; box-shadow: none !important; }
+.para-quem .texto-corrido__fecha { margin-top: var(--esp-5); }
+.para-quem .texto-corrido__fecha strong { display: inline-block; background: var(--k-tinta) !important; color: var(--k-sol) !important; padding: .85rem 1.15rem; border-radius: 16px; box-shadow: 0 5px 0 var(--k-coral); transform: rotate(-1deg); font-size: 1.1rem; line-height: 1.45; }
+.para-quem .titulo-secao em.destaque-pilula { text-decoration: none !important; background: var(--k-tinta) !important; color: var(--k-sol) !important; padding: 0 .35em; border-radius: .3em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+/* Kit: 3 imagens, a última ocupa a largura toda */
+.kit__fotos .kit__foto:last-child { grid-column: 1 / -1; }
+/* Capas novas, na proporção 4:3 */
+.vol img { aspect-ratio: 1448 / 1086; object-fit: cover; }
+.plano__capa { max-width: 100% !important; aspect-ratio: 1448 / 1086; border-radius: 12px; }
+/* 3 colunas do mesmo tamanho e alinhadas (2026-12-09, pedido do dono) */
+@media (min-width: 960px) {
+  .planos { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; align-items: stretch !important; }
+  .plano--destaque { transform: none !important; }
+}
+.plano { display: flex; flex-direction: column; }
+.plano .botao { margin-top: auto; }
+.plano .caixa-preco__chamada { margin-block: var(--esp-4); }
+.plano .caixa-preco__de { margin: 0; }
+/* Lista dentro de cada coluna de preço (2026-12-09) */
+.plano__historias { margin: var(--esp-4) auto 0; display: inline-block; background: var(--k-tinta); color: var(--k-sol); font-family: var(--fonte-titulo); font-size: 1.25rem; padding: .35rem 1.1rem; border-radius: 999px; box-shadow: 0 4px 0 var(--k-coral); }
+.plano__historias strong { color: var(--k-sol); font-size: 1.45rem; }
+.plano__lista { text-align: left; margin: var(--esp-4) 0 var(--esp-5); padding: 0; display: grid; gap: .55rem; }
+.plano__lista li { font-size: .9rem; line-height: 1.45; gap: .5rem; }
+.plano__lista svg { width: 1.05rem; height: 1.05rem; flex: none; margin-top: .15rem; }
+/* Foto do topo nova, 1672 × 941 (2026-12-09) */
+.hero__foto img { aspect-ratio: 1672 / 941; }
+@media (min-width: 768px) {
+    .hero .hero__foto { aspect-ratio: 1672 / 941; width: clamp(min(100%, 640px), calc((100vh - 250px) * 1.777), min(100%, 1400px)); }
+}
+/* Imagens do kit como folhas impressas (2026-12-09, pedido do dono: "melhore essas imagens") */
+.kit__fotos { gap: 1.6rem 1.25rem; padding: .75rem .25rem 0; }
+.kit__foto { position: relative; }
+.kit__foto a { display: block; background: #fff; padding: .55rem; border-radius: 6px; box-shadow: 0 2px 0 rgb(29 26 22 / .08), 0 14px 28px rgb(29 26 22 / .18); transform: rotate(-1.5deg); transition: transform .3s ease, box-shadow .3s ease; }
+.kit__foto:nth-child(2) a { transform: rotate(1.5deg); }
+.kit__foto:nth-child(3) a { transform: rotate(-.6deg); }
+.kit__foto a::before { content: ""; position: absolute; top: -.6rem; left: 50%; width: 4.5rem; height: 1.3rem; translate: -50% 0; rotate: -3deg; background: var(--fita); opacity: .9; border-radius: 3px; box-shadow: 0 2px 4px rgb(29 26 22 / .15); z-index: 1; }
+.kit__foto a:hover, .kit__foto a:focus-visible { transform: rotate(0) scale(1.03); box-shadow: 0 2px 0 rgb(29 26 22 / .08), 0 22px 40px rgb(29 26 22 / .24); }
+.kit__foto img { aspect-ratio: 2000 / 1415 !important; object-fit: contain !important; border: 0 !important; border-radius: 2px !important; box-shadow: none !important; background: #fff; }
+.kit__foto figcaption { margin-top: .8rem; text-align: center; font-family: var(--fonte-titulo); font-size: 1rem; }
+@media (prefers-reduced-motion: reduce) { .kit__foto a { transition: none; } }
+</style>
+</head>
+
+<body>
+    <!-- Ícones usados mais de uma vez -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-brilho" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7Z"/><path d="M19 15.5c.25 1.6 1 2.35 2.5 2.5-1.5.25-2.25 1-2.5 2.5-.25-1.5-1-2.25-2.5-2.5 1.5-.15 2.25-.9 2.5-2.5Z"/></symbol>
+        <symbol id="i-seta" viewBox="0 0 74 74"><circle style="fill: var(--seta-circulo)" r="37" cy="37" cx="37"/><path style="fill: var(--seta-icone)" d="M25 35.5C24.1716 35.5 23.5 36.1716 23.5 37C23.5 37.8284 24.1716 38.5 25 38.5V35.5ZM49.0607 38.0607C49.6464 37.4749 49.6464 36.5251 49.0607 35.9393L39.5147 26.3934C38.9289 25.8076 37.9792 25.8076 37.3934 26.3934C36.8076 26.9792 36.8076 27.9289 37.3934 28.5147L45.8787 37L37.3934 45.4853C36.8076 46.0711 36.8076 47.0208 37.3934 47.6066C37.9792 48.1924 38.9289 48.1924 39.5147 47.6066L49.0607 38.0607ZM25 38.5L48 38.5V35.5L25 35.5V38.5Z"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17l9-10"/></symbol>
+        <symbol id="i-check-circulo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.7 2.7L16.2 9"/></symbol>
+        <symbol id="i-estrela" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.5 2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6L2.5 9.3l6.6-.8Z"/></symbol>
+        <symbol id="i-cadeado" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+        <symbol id="i-raio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H12L11 22l8.5-11.5H12Z"/></symbol>
+        <symbol id="i-presente" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5"/><path d="M12 8C10.5 4.5 7 4.5 7 6.5S10 8 12 8Zm0 0c1.5-3.5 5-3.5 5-1.5S14 8 12 8Z"/></symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+        <symbol id="i-email" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></symbol>
+    </svg>
+
+    <!-- ================= CABEÇALHO ================= -->
+    <header class="cabecalho" data-cabecalho hidden>
+        <div class="container cabecalho__linha">
+            <!-- 2026-12-09: logo do cabeçalho tirada a pedido do dono. Era: <a class="marca marca--selo" href="#topo"><img src="img/selo.webp"></a> -->
+            <!-- Botões "Sou aluno" e "Começar" do modelo tirados: sem copy (decisão do Arquiteto, 2026-12-08). -->
+        </div>
+    </header>
+
+    <main id="topo">
+        <!-- ================= SEÇÃO 1 · ABERTURA (copy seção 1) =================
+             ORIENTAÇÃO DE TROCA · Topo (2026-12-09): foto da família no fundo (img/hero-familia.webp no computador, 1170 × 668;
+             img/hero-familia-celular.webp no celular, 900 × 636; original em img/hero-familia-original.jpg). Os recortes param acima
+             do livro verde e da caneca da foto original: não recorte mais para baixo. As capas ficam em img/hero-capas-transparente.webp,
+             ao lado do botão no computador e logo abaixo dele no celular. As notas abaixo são da versão anterior do topo.
+             PROVISÓRIO: montadas com as capas reais dos PDFs (sem custo). O dono ainda escolhe entre manter as capas,
+             gerar uma cena com IA (gasta crédito, só com ok) ou usar uma foto dele. Siga gerar-imagens.md desta pasta;
+             preserve as duas composições e os data-campo. -->
+        <section class="hero" data-hero-desfoque>
+            <!-- Foto da primeira dobra (pedido do dono em 2026-12-09, segunda foto: família com as capas), inteira: "veja de que forma aparece a familia toda".
+                 Recorte img/hero-familia-inteira*.webp: só tira o rodapé da mesa e uma faixa de parede; ninguém é cortado.
+                 Original em img/hero-familia-capas-original.jpg. A foto anterior (img/hero-familia*.webp e hero-familia-original.jpg) saiu de uso e ficou na pasta. -->
+            <!-- 2026-12-09: foto do topo trocada pelo dono (família com os manuais corretos). A anterior, img/hero-familia-inteira*.webp, ficou na pasta. -->
+            <div class="hero__foto" aria-hidden="true">
+                <img src="img/hero-familia-manuais-celular.webp" srcset="img/hero-familia-manuais-celular.webp 900w, img/hero-familia-manuais.webp 1672w"
+                     sizes="(min-width: 768px) min(100vw, 1400px), 100vw" width="1672" height="941" alt="" fetchpriority="high" data-campo="hero_foto">
+            </div>
+            <span class="so-leitor" data-campo="hero_imagem">img/hero-capas.webp</span>
+            <div class="container hero__conteudo">
+                <p class="hero__chapeu" data-entrada data-campo="hero_chapeu">Para pais e mães de crianças de 4 a 8 anos</p>
+                <h1 class="hero__titulo" data-entrada style="--atraso:80ms" data-campo="hero_titulo">O maior legado que você pode deixar para seus filhos é <em>uma fé que atravessa gerações</em>.</h1>
+                <p class="hero__subtitulo" data-entrada style="--atraso:160ms" data-campo="hero_subtitulo">Transforme 20 a 30 minutos da sua semana em um momento de conexão, aprendizado da Palavra e crescimento espiritual com seus filhos, de forma didática e simples. <strong>Mesmo que você não saiba nada sobre a Bíblia.</strong></p>
+                <div class="hero__compra">
+                <div class="hero__acao">
+                <a class="botao" href="#oferta" data-checkout data-entrada style="--atraso:240ms" data-campo="hero_botao_link"><span data-campo="hero_botao_texto">Quero começar o encontro da semana</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                <div class="hero__prova" data-entrada style="--atraso:320ms">
+                    <!-- Avatares do modelo tirados: não há fotos de clientes reais. -->
+                </div>
+                </div>
+                <!-- Capas do topo tiradas nesta versão: a foto do topo já traz as duas capas (pedido do dono em 2026-12-09). Para voltar, descomente:
+                <div class="hero__imagem" data-entrada style="&#45;&#45;atraso:400ms">
+                    <img src="img/hero-capas-transparente.webp" width="1131" height="792" alt="Capas do Volume 1 (Velho Testamento) e do Volume 2 (Novo Testamento) do Sementinhas da Palavra" data-campo="hero_imagem_celular">
+                </div>
+                -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 2 · PARE E PENSE (texto do dono, 2026-12-09; substitui "A cena de hoje") ================= -->
+        <div class="painel-escuro painel--lavanda">
+        <section class="secao texto-corrido pense">
+            <div class="container pense__grade">
+            <figure class="pense__foto" data-entrada="esquerda"><img src="img/hero-familia.webp" width="1170" height="668" alt="" loading="lazy"></figure>
+            <div class="pense__texto" data-entrada data-campo="cena_texto">
+                <p class="texto-corrido__abre">Pare e pense</p>
+                <h2 class="titulo-secao">Quem está ensinando os valores que seus filhos levarão para a vida?</h2>
+                <p>Todos os dias, nossos filhos estão aprendendo alguma coisa.</p>
+                <p>Na escola, nos desenhos, nas redes sociais, nos vídeos e nas conversas com os amigos.</p>
+                <p><strong>Mas quanto tempo temos dedicado intencionalmente para ensinar a Palavra de Deus dentro da nossa própria casa?</strong></p>
+                <p>Organizamos a rotina escolar, as atividades esportivas, os compromissos e os momentos de lazer. Mas, muitas vezes, temos dificuldade de encontrar espaço para o crescimento espiritual da família.</p>
+                <p>Não por falta de amor ou de vontade, mas porque nem sempre sabemos por onde começar.</p>
+                <p>Foi pensando nisso que nasceu o Sementinhas da Palavra.</p>
+                <p>Uma maneira simples, leve e intencional de ajudar as famílias a viverem o ensino da Palavra dentro de casa.</p>
+                <p class="destaque-cartao"><strong>Você não precisa saber todas as respostas. Precisa apenas estar presente e disposto a aprender junto.</strong></p>
+                <p class="texto-corrido__fecha">Pai, mãe, pai ou mãe solo, avós, tios ou responsáveis: toda família é bem-vinda. O que importa é ter alguém que ame a criança sentado ao lado dela.</p>
+            </div>
+            </div>
+        </section>
+        </div>
+
+        <!-- ================= SEÇÃO 3 · A CASA PLANTA (painel escuro com citação em destaque) ================= -->
+        <div class="painel-escuro painel--coral">
+            <section class="secao casa-planta">
+                <div class="container container--estreito centro">
+                    <figure class="foto-funde foto-funde--coral" data-entrada><img src="img/foto-igreja-casa.webp" width="1248" height="832" alt="Pai lê uma Bíblia infantil no sofá com a filha e o filho, enquanto a mãe abraça a família por trás" loading="lazy"></figure>
+                    <p class="texto-corrido__abre" data-entrada>Igreja e família</p>
+                    <h2 class="titulo-secao" data-entrada data-campo="casa_titulo">O que começa na igreja pode continuar <em>dentro de casa</em>.</h2>
+                    <div class="casa-planta__texto" data-entrada data-campo="casa_texto">
+                        <p>O Sementinhas da Palavra nasceu para aproximar ainda mais a igreja e a família na missão de ensinar a Palavra de Deus às crianças.</p>
+                        <p>A igreja ensina, orienta e caminha ao lado das famílias.</p>
+                        <p>Em casa, pais, mães, avós e responsáveis têm a oportunidade de transformar esses ensinamentos em conversas, experiências e hábitos que fazem parte da vida dos filhos.</p>
+                        <p>O nosso desejo é que a Palavra não esteja presente apenas aos domingos, mas também à mesa, nas conversas e na rotina de cada lar.</p>
+                        <p>E se a sua família não frequenta uma igreja, entenda que sua casa deve ser o primeiro lugar de fé. Plantar as sementes da Palavra dentro de casa é fundamental para construir uma família com princípios, valores e fé.</p>
+                        <p class="casa-planta__citacao"><strong>A igreja começa dentro de sua casa. A casa planta, a igreja rega, Deus faz crescer.</strong></p>
+                        <p>“Ensine-as com persistência a seus filhos. Converse sobre elas quando estiver sentado em casa.”<br>Deuteronômio 6.7</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= SEÇÃO 4 · É PARA VOCÊ SE... ================= -->
+        <div class="painel-escuro painel--sol">
+        <section class="secao para-quem" id="como-funciona">
+            <div class="container para-quem__grade">
+                <!-- 2026-12-09: "É para você se..." trocado pelo texto do dono, "O encontro semanal". -->
+                <div class="para-quem__intro" data-entrada="esquerda">
+                    <p class="texto-corrido__abre">O encontro semanal</p>
+                    <h2 class="titulo-secao" data-campo="para_quem_titulo"><em class="destaque-pilula">30 semanas.</em> Uma oportunidade de transformar a rotina espiritual da sua família.</h2>
+                    <figure class="foto-moldura foto-zoom"><img src="img/foto-encontro-mesa.webp" width="1248" height="832" alt="Família à mesa à noite: a mãe lê a Bíblia enquanto a filha e o filho pintam os cadernos e o pai acompanha sorrindo" loading="lazy"></figure>
+                </div>
+                <div class="para-quem__conteudo texto-corrido" data-entrada="direita">
+                    <p><strong>Você não precisa mudar toda a sua rotina.</strong></p>
+                    <p>Escolha um dia da semana, reúna seus filhos e reserve de 20 a 30 minutos.</p>
+                    <p>Semana após semana, a Bíblia começa a fazer parte das conversas, a oração ganha espaço na rotina e os momentos em família se tornam ainda mais significativos.</p>
+                    <p><strong>Não buscamos famílias perfeitas. Buscamos famílias dispostas a caminhar juntas com Deus.</strong></p>
+                    <p>Mais do que completar dois cadernos, o nosso desejo é ajudar sua família a construir um hábito que continue mesmo depois da última página.</p>
+                    <p class="texto-corrido__fecha"><strong>Aproveite essa fase tão importante dos seus filhos. Eles vão levar isso pra vida.</strong></p>
+                </div>
+            </div>
+            <!-- 2026-12-09: grade dos 6 passos com selos numerados e as 3 pílulas (pedido do dono, referência enviada por ele). -->
+            <div class="container passos6" data-entrada>
+                <div class="passos6__grade">
+                    <article class="passo6"><span class="passo6__num" style="--c:var(--k-coral)">1</span><h3>Achar na linha do tempo</h3><p>No rodapé de cada página, vejam onde a história fica na Bíblia.</p></article>
+                    <article class="passo6"><span class="passo6__num" style="--c:var(--k-menta)">2</span><h3>Ler juntos</h3><p>Um adulto da família lê “A história de hoje”, em linguagem simples.</p></article>
+                    <article class="passo6"><span class="passo6__num" style="--c:var(--k-lavanda)">3</span><h3>Pintar juntos</h3><p>4 desenhos por história. Cada um pinta uma parte da mesma página.</p></article>
+                    <article class="passo6"><span class="passo6__num" style="--c:var(--k-sol)">4</span><h3>Explicar</h3><p>Embaixo de cada desenho, a linha “Para explicar” ajuda quem cuida a ensinar.</p></article>
+                    <article class="passo6"><span class="passo6__num" style="--c:var(--k-coral)">5</span><h3>Conversar e orar</h3><p>Uma pergunta para a conversa e a oração “Vamos orar juntos”, que ensina a criança a orar.</p></article>
+                    <article class="passo6"><span class="passo6__num" style="--c:var(--k-menta)">6</span><h3>Viver a história</h3><p>Uma atividade “Em família” para fazer durante a semana.</p></article>
+                </div>
+                <ul class="passos6__pilulas">
+                    <li>15 semanas no Velho Testamento</li>
+                    <li>15 semanas no Novo Testamento</li>
+                    <li>30 encontros: uma jornada pelas principais histórias bíblicas em cerca de 7 meses</li>
+                </ul>
+            </div>
+        </section>
+        </div>
+
+        <!-- ================= SEÇÕES 5 E 6 · ENCONTRO DA MESA E VEJA POR DENTRO (painel escuro) ================= -->
+        <div class="painel-escuro painel--menta painel-escuro--brilho-baixo" id="modulos">
+            <!-- SEÇÃO 5 · O QUE VEM NO KIT (2026-12-09, pedido do dono: substitui o carrossel "O Encontro da Mesa") -->
+            <section class="secao kit">
+                <div class="container kit__grade">
+                    <div class="kit__texto" data-entrada="esquerda">
+                        <p class="kit__rotulo">O que vem no kit</p>
+                        <h2 class="titulo-secao">2 cadernos, 30 histórias, tudo pronto para usar</h2>
+                        <ul class="kit__lista">
+<li class="kit__item"><span class="kit__icone" aria-hidden="true">1</span><div><h3>Volume 1 · Velho Testamento e Volume 2 · Novo Testamento</h3><p>96 páginas cada, em PDF para imprimir em casa no papel A4.</p></div></li>
+<li class="kit__item"><span class="kit__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5L9 20H4v-5Z"/></svg></span><div><h3>120 páginas para colorir</h3><p>4 desenhos por história, com uma frase curta para a criança.</p></div></li>
+<li class="kit__item"><span class="kit__icone" aria-hidden="true">?</span><div><h3>“Para explicar”, em cada desenho</h3><p>Uma linha para o adulto ensinar a ideia principal da cena.</p></div></li>
+<li class="kit__item"><span class="kit__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 8h12M6 12h12M6 16h12"/></svg></span><div><h3>“A história de hoje”</h3><p>O texto para o adulto ler antes de pintar.</p></div></li>
+<li class="kit__item"><span class="kit__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.6 12 20 12 20Z"/></svg></span><div><h3>Versículo, conversa e “Em família”</h3><p>Uma página por história, com espaço para a criança desenhar.</p></div></li>
+<li class="kit__item"><span class="kit__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11M12 11c0-3 2-6 2-6M12 11c0-3-2-6-2-6M8 21h8"/></svg></span><div><h3>“Vamos orar juntos”</h3><p>Uma oração em família ao final de cada história, para ensinar a criança a orar.</p></div></li>
+<li class="kit__item"><span class="kit__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M14 7l5 5-5 5"/></svg></span><div><h3>Linha do tempo da Bíblia</h3><p>8 partes, do Começo à Igreja. A criança pinta o círculo onde está.</p></div></li>
+<li class="kit__item"><span class="kit__icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span><div><h3>Carta à família e guia de uso</h3><p>No começo de cada volume, para vocês começarem sem dúvida.</p></div></li>
+                        </ul>
+                    </div>
+                    <div class="kit__fotos" data-entrada="direita">
+<figure class="kit__foto" style="--fita:var(--k-sol)"><a href="img/kit-historia-de-hoje.webp" target="_blank" rel="noopener" aria-label="Ver em tamanho grande: A história de hoje"><img src="img/kit-historia-de-hoje.webp" width="2000" height="1415" alt="Página “A história de hoje” da história 1, A Criação" loading="lazy"></a><figcaption>A história de hoje</figcaption></figure>
+<figure class="kit__foto" style="--fita:var(--k-menta)"><a href="img/kit-desenho-para-explicar.webp" target="_blank" rel="noopener" aria-label="Ver em tamanho grande: Desenho com “Para explicar”"><img src="img/kit-desenho-para-explicar.webp" width="2000" height="1415" alt="Página de pintar com animais e a dica “Para explicar”" loading="lazy"></a><figcaption>Desenho com “Para explicar”</figcaption></figure>
+<figure class="kit__foto" style="--fita:var(--k-coral)"><a href="img/kit-versiculo-e-oracao.webp" target="_blank" rel="noopener" aria-label="Ver em tamanho grande: Versículo, “Em família” e oração"><img src="img/kit-versiculo-e-oracao.webp" width="2000" height="1415" alt="Página com versículo, Para conversar, Em família e Vamos orar juntos" loading="lazy"></a><figcaption>Versículo, “Em família” e oração</figcaption></figure>
+</div>
+                </div>
+                <div class="container tecnicas__cta" data-entrada>
+                    <p class="tecnicas__fecho">Você não prepara nada. É só imprimir, sentar à mesa e começar.</p>
+                </div>
+            </section>
+
+            <!-- SEÇÃO 6 · AS 30 HISTÓRIAS (2026-12-09, pedido do dono: substitui "Veja por dentro"; capas reais dos volumes) -->
+            <section class="secao historias30">
+                <div class="container">
+                    <div data-entrada>
+                        <p class="kit__rotulo historias30__rotulo">As 30 histórias</p>
+                        <h2 class="titulo-secao">As principais histórias bíblicas em ordem</h2>
+                    </div>
+                    <div class="historias30__grade" data-entrada>
+<article class="vol" style="--c:var(--k-coral)"><img src="img/capa-volume-1.webp" width="1448" height="1086" alt="Capa do Volume 1 · Velho Testamento" loading="lazy"><h3>Volume 1 · Velho Testamento</h3><p class="vol__sub">Do começo de tudo aos profetas</p><ol class="vol__lista"><li><b>1</b>A Criação</li><li><b>2</b>A escolha no jardim</li><li><b>3</b>A Arca de Noé</li><li><b>4</b>Abraão e as estrelas</li><li><b>5</b>O bebê Moisés</li><li><b>6</b>Moisés e a sarça ardente</li><li><b>7</b>O mar Vermelho</li><li><b>8</b>Os Dez Mandamentos</li><li><b>9</b>As muralhas de Jericó</li><li><b>10</b>Sansão, o homem forte</li><li><b>11</b>Samuel ouve a voz de Deus</li><li><b>12</b>Davi e Golias</li><li><b>13</b>Salomão pede sabedoria</li><li><b>14</b>Jonas e o grande peixe</li><li><b>15</b>Daniel na cova dos leões</li></ol></article>
+<article class="vol" style="--c:var(--k-lavanda)"><img src="img/capa-volume-2.webp" width="1448" height="1086" alt="Capa do Volume 2 · Novo Testamento" loading="lazy"><h3>Volume 2 · Novo Testamento</h3><p class="vol__sub">De Jesus menino à igreja que nasce</p><ol class="vol__lista"><li><b>16</b>O nascimento de Jesus</li><li><b>17</b>Os magos seguem a estrela</li><li><b>18</b>O batismo de Jesus</li><li><b>19</b>A pesca maravilhosa</li><li><b>20</b>A casa sobre a rocha</li><li><b>21</b>Jesus acalma a tempestade</li><li><b>22</b>Os pães e os peixes</li><li><b>23</b>O bom samaritano</li><li><b>24</b>A ovelha perdida</li><li><b>25</b>O filho que voltou para casa</li><li><b>26</b>Jesus e as crianças</li><li><b>27</b>O semeador</li><li><b>28</b>Jesus está vivo! (Páscoa)</li><li><b>29</b>Jesus sobe ao céu</li><li><b>30</b>O Espírito Santo chega (Pentecostes)</li></ol></article>
+                    </div>
+                    <div class="provas__cta" data-entrada>
+                        <a class="botao botao--claro" href="#oferta" data-checkout><span data-campo="botao_texto_5">Quero as 30 histórias</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= SEÇÃO 8 · MEMÓRIAS E GERAÇÕES (2026-12-09, pedido do dono: substitui "Feito com fidelidade à Palavra") ================= -->
+        <section class="secao geracoes">
+            <div class="container geracoes__intro">
+            <figure class="geracoes__foto foto-zoom" data-entrada="esquerda"><img src="img/foto-maos-pintando.webp" width="1024" height="1024" alt="Mãos de um adulto e de uma criança pintam juntas um desenho de Jesus com as crianças" loading="lazy"></figure>
+            <div data-entrada="direita">
+                <p class="geracoes__rotulo">Memórias que ficam</p>
+                <h2 class="titulo-secao">Que lembranças seus filhos terão da infância quando crescerem?</h2>
+                <div class="geracoes__texto">
+                    <p>Talvez eles não se lembrem de todos os brinquedos que ganharam, das roupas que usaram ou dos desenhos que assistiram.</p>
+                    <p>Mas poderão guardar no coração as lembranças de uma família reunida à mesa, aprendendo sobre Deus, conversando, sorrindo e orando juntos.</p>
+                    <p><strong>A infância passa. As sementes plantadas no coração podem permanecer por toda a vida.</strong></p>
+                    <p>Comece a construir essas memórias hoje.</p>
+                </div>
+            </div>
+            </div>
+            <div class="container geracoes__trilha" data-entrada>
+                <div class="geracoes__passo"><span style="--c:var(--k-coral)"></span><h3>Você ensina</h3><p>hoje, à mesa</p></div>
+                <i aria-hidden="true"></i>
+                <div class="geracoes__passo"><span style="--c:var(--k-lavanda)"></span><h3>Seus filhos aprendem</h3><p>e guardam no coração</p></div>
+                <i aria-hidden="true"></i>
+                <div class="geracoes__passo"><span style="--c:var(--k-menta)"></span><h3>Seus netos herdam</h3><p>a mesma fé</p></div>
+            </div>
+            <div class="container container--estreito centro" data-entrada>
+                <p class="geracoes__grande">Isso atravessa gerações.</p>
+                <blockquote class="geracoes__versiculo"><p>“Recordo-me da sua fé não fingida, que primeiro habitou em sua avó Loide e em sua mãe, Eunice, e estou convencido de que também habita em você.”</p><cite>2 Timóteo 1.5</cite></blockquote>
+                <a class="botao" href="#oferta" data-checkout><span>Quero o kit</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÃO 8C · UM DIA, SEUS FILHOS (2026-12-09, bloco enviado pelo dono) ================= -->
+        <div class="painel-escuro painel--lavanda">
+        <section class="secao legado">
+            <figure class="foto-funde foto-funde--lavanda legado__foto" data-entrada><img src="img/foto-geracoes-orando.webp" width="1248" height="832" alt="Avó, mãe, pai e duas crianças oram de mãos dadas à mesa da cozinha, com a Bíblia e um caderno de pintar" loading="lazy"></figure>
+            <div class="container container--estreito centro" data-entrada>
+                <h2 class="titulo-secao">Um dia, seus filhos também poderão ensinar aos filhos deles aquilo que aprenderam com você.</h2>
+                <p class="legado__abre">E tudo pode começar com uma Bíblia aberta, alguns lápis de cor e uma família reunida à mesa.</p>
+                <ul class="legado__lista">
+                    <li>Não espere a rotina ficar mais tranquila.</li>
+                    <li>Não espere ter todas as respostas.</li>
+                    <li>Não espere seus filhos crescerem.</li>
+                </ul>
+                <p>Aproveite a oportunidade que Deus lhe dá hoje de semear a Palavra no coração deles.</p>
+                <p>Que a sua casa seja um lugar de fé, amor, união e aprendizado. Que os ensinamentos de hoje se transformem em um legado para as próximas gerações.</p>
+                <p class="legado__frase">A infância passa. O legado permanece.</p>
+                <blockquote class="geracoes__versiculo"><p>“Eu e a minha família serviremos ao Senhor.”</p><cite>Josué 24.15</cite></blockquote>
+                <a class="botao" href="#oferta" data-checkout><span>Quero começar essa jornada com minha família</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+            </div>
+        </section>
+        </div>
+
+        <!-- ================= SEÇÕES 7, 9 E 10 · O QUE VOCÊ RECEBE, OFERTA E GARANTIA (painel escuro) ================= -->
+        <div class="painel-escuro painel--sol">
+            <!-- 2026-12-09: 3 opções de compra, a pedido do dono (Vol. 1 · Kit · Vol. 2). A caixa única antiga está em _sobras-do-modelo/2026-12-09-oferta-caixa-unica.html -->
+            <section class="secao oferta" id="oferta">
+                <div class="container">
+                    <div class="oferta__chamada centro" data-entrada>
+                        <h2 class="titulo-secao" data-campo="oferta_titulo">Escolha como <em>começar</em></h2>
+                        <p data-campo="oferta_texto" style="margin-inline:auto">Um caderno de cada vez ou os dois juntos: 30 semanas, cerca de 7 meses de uma história por semana.</p>
+                    </div>
+                    <div class="planos" data-entrada>
+                    <div class="caixa-preco plano">
+                        <img class="plano__capa" src="img/capa-volume-1.webp" width="1448" height="1086" alt="Capa do Volume 1 · Velho Testamento" loading="lazy">
+                        <p class="caixa-preco__chamada"><span>Vol. 1 · Velho Testamento · 15 encontros</span></p>
+                        <p class="caixa-preco__valor"><span>R$</span><strong>14</strong><span>,90</span></p>
+                        <p class="plano__historias"><strong>15 histórias</strong> bíblicas</p>
+                        <ul class="lista-oferta plano__lista"><li><svg><use href="#i-check-circulo"/></svg><span><strong>1 caderno em PDF, 96 páginas</strong>, para imprimir em casa no papel A4.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>60 páginas para pintar</strong>, cada uma com a dica “Para explicar”.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>“A história de hoje”</strong>, pronta para o adulto ler em voz alta.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Em cada história:</strong> versículo, pergunta para conversar, oração para fazer juntos, atividade da semana e espaço para desenhar.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Linha do tempo da Bíblia</strong>, em 8 partes.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Carta à família e guia “Como usar”</strong> no começo do volume.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Miolo em preto e branco e capa colorida</strong>, para economizar tinta.</span></li></ul>
+                        <a class="botao botao--largo botao--contorno" href="https://pay.cakto.com.br/o8fupkt_1437600" data-campo="link_avulso_vol1"><span>Quero o Volume 1</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                        <div class="selo-compra"><span><svg><use href="#i-cadeado"/></svg>Pagamento seguro pela Cakto.</span><span><svg><use href="#i-email"/></svg>Você recebe o acesso por e-mail.</span></div>
+                    </div>
+                    <div class="caixa-preco plano plano--destaque">
+                        <span class="tag tag--cta caixa-preco__selo">mais completo</span>
+                        <img class="plano__capa" src="img/capa-kit.webp" width="1448" height="1086" alt="Capa do Kit Novo e Velho Testamento" loading="lazy" data-campo="logo_oferta">
+                        <p class="caixa-preco__chamada"><span data-campo="oferta_chamada_preco">Kit Vol. 1 + Vol. 2 · 30 encontros</span></p>
+                        <p class="caixa-preco__de">De <span class="preco-riscado">R$&nbsp;29,80</span> por</p>
+                        <p class="caixa-preco__valor"><span data-campo="oferta_parcelas">R$</span><strong data-campo="preco">24</strong><span data-campo="preco_centavos">,90</span></p>
+                        <p class="caixa-preco__avista" data-campo="preco_avista">Menos de R$&nbsp;1 por encontro.</p>
+                        <p class="plano__historias"><strong>30 histórias</strong> bíblicas</p>
+                        <ul class="lista-oferta plano__lista"><li><svg><use href="#i-check-circulo"/></svg><span><strong>2 cadernos em PDF, 96 páginas cada</strong>, para imprimir em casa no papel A4.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>120 páginas para pintar</strong>, cada uma com a dica “Para explicar”.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>“A história de hoje”</strong>, pronta para o adulto ler em voz alta.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Em cada história:</strong> versículo, pergunta para conversar, oração para fazer juntos, atividade da semana e espaço para desenhar.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Linha do tempo da Bíblia</strong>, em 8 partes.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Carta à família e guia “Como usar”</strong> no começo de cada volume.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Miolo em preto e branco e capa colorida</strong>, para economizar tinta.</span></li></ul>
+                        <a class="botao botao--largo" href="https://pay.cakto.com.br/k8kwauv_1437680" data-campo="link_kit"><span data-campo="botao_texto_6">Quero o kit com os 2 volumes</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                        <div class="selo-compra"><span><svg><use href="#i-cadeado"/></svg>Pagamento seguro pela Cakto.</span><span><svg><use href="#i-email"/></svg>Você recebe o acesso por e-mail.</span></div>
+                    </div>
+                    <div class="caixa-preco plano">
+                        <img class="plano__capa" src="img/capa-volume-2.webp" width="1448" height="1086" alt="Capa do Volume 2 · Novo Testamento" loading="lazy">
+                        <p class="caixa-preco__chamada"><span>Vol. 2 · Novo Testamento · 15 encontros</span></p>
+                        <p class="caixa-preco__valor"><span>R$</span><strong>14</strong><span>,90</span></p>
+                        <p class="plano__historias"><strong>15 histórias</strong> bíblicas</p>
+                        <ul class="lista-oferta plano__lista"><li><svg><use href="#i-check-circulo"/></svg><span><strong>1 caderno em PDF, 96 páginas</strong>, para imprimir em casa no papel A4.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>60 páginas para pintar</strong>, cada uma com a dica “Para explicar”.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>“A história de hoje”</strong>, pronta para o adulto ler em voz alta.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Em cada história:</strong> versículo, pergunta para conversar, oração para fazer juntos, atividade da semana e espaço para desenhar.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Linha do tempo da Bíblia</strong>, em 8 partes.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Carta à família e guia “Como usar”</strong> no começo do volume.</span></li><li><svg><use href="#i-check-circulo"/></svg><span><strong>Miolo em preto e branco e capa colorida</strong>, para economizar tinta.</span></li></ul>
+                        <a class="botao botao--largo botao--contorno" href="https://pay.cakto.com.br/yujdvy3_1437638" data-campo="link_avulso_vol2"><span>Quero o Volume 2</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                        <div class="selo-compra"><span><svg><use href="#i-cadeado"/></svg>Pagamento seguro pela Cakto.</span><span><svg><use href="#i-email"/></svg>Você recebe o acesso por e-mail.</span></div>
+                    </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SEÇÃO 10 · GARANTIA ================= -->
+            <section class="secao garantia">
+                <div class="container container--estreito centro">
+                    <div class="garantia__selo" data-entrada>
+                        <svg class="texto-circulo" viewBox="0 0 200 200" aria-hidden="true">
+                            <defs><path id="circulo-garantia" d="M100,100 m-84,0 a84,84 0 1,1 168,0 a84,84 0 1,1 -168,0"/></defs>
+                            <text fill="currentColor"><textPath href="#circulo-garantia" textLength="522" lengthAdjust="spacing" data-campo="garantia_circulo">Garantia de 7 dias · Garantia de 7 dias · Garantia de 7 dias ·</textPath></text>
+                        </svg>
+                        <div class="garantia__selo-miolo"><strong data-campo="garantia_dias">7</strong><span>dias</span></div>
+                    </div>
+                    <h2 class="titulo-secao" data-entrada data-campo="garantia_titulo">Garantia de <em>7 dias</em></h2>
+                    <p data-entrada data-campo="garantia_texto">Faça o primeiro encontro com seus filhos. Se não for para a sua família, peça o dinheiro de volta em até 7 dias, sem perguntas.</p>
+                    <p data-entrada>Para pedir, é só escrever para <span class="marcador" data-campo="email_suporte">[INSERIR e-mail ou WhatsApp de suporte]</span>.</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= SEÇÃO 11 · COMPREI, E AGORA? (cards de recurso do modelo, numerados) ================= -->
+        <section class="secao comprei">
+            <div class="container container--medio">
+                <h2 class="titulo-secao centro" style="max-width: none" data-entrada data-campo="comprei_titulo">Comprei, <em>e agora?</em></h2>
+                <ol class="comprei__passos" data-campo="comprei_passos">
+                    <li class="card-recurso" data-entrada><span class="icone-redondo icone-redondo--destaque">1</span><span>Você recebe um e-mail da Cakto assim que o pagamento é confirmado.</span></li>
+                    <li class="card-recurso" data-entrada style="--atraso:100ms"><span class="icone-redondo icone-redondo--destaque">2</span><span>Baixa os PDFs pelo link do e-mail.</span></li>
+                    <li class="card-recurso" data-entrada style="--atraso:200ms"><span class="icone-redondo icone-redondo--destaque">3</span><span>Imprime em casa e marca a primeira noite à mesa.</span></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ================= SEÇÕES 11B E 12 · MANDE PARA OUTRA FAMÍLIA E PERGUNTAS RÁPIDAS (painel escuro) ================= -->
+        <div class="painel-escuro painel--coral painel-escuro--brilho-baixo">
+            <section class="secao faq-secao">
+                <div class="container faq-secao__grade">
+                    <div data-entrada="esquerda">
+                        <h2 class="titulo-secao" data-campo="faq_titulo">Perguntas rápidas</h2>
+                        <div class="faq-secao__contatos">
+                            <!-- Copy 11B. Compartilhar pelo WhatsApp, sem número: abre a escolha do contato com a mensagem pronta.
+                                 Trocar [INSERIR link da página] pelo endereço final quando a página for ao ar. -->
+                            <a class="card-contato" href="https://wa.me/?text=Achei%20um%20material%20lindo%20para%20fazer%20um%20encontro%20com%20as%20crian%C3%A7as%20em%20casa%2C%20uma%20vez%20por%20semana%2C%20com%20hist%C3%B3rias%20da%20B%C3%ADblia%20para%20pintar%20e%20orar%20juntos.%20Olha%3A%20%5BINSERIR%20link%20da%20p%C3%A1gina%5D" target="_blank" rel="noopener" data-campo="whatsapp_link"><span class="card-contato__icone" aria-hidden="true"><svg><use href="#i-whatsapp"/></svg></span><span class="card-contato__texto"><strong data-campo="contato_titulo_1">Mande para outra família</strong><span data-campo="contato_texto_1">Conhece uma família que também quer viver o ministério do lar? Mande esta página para ela.</span><span class="card-contato__acao">Enviar para uma família</span></span></a>
+                        </div>
+                    </div>
+                    <div data-faq data-entrada="direita">
+                        <details class="faq" open>
+                            <summary data-campo="faq_pergunta_1">Preciso imprimir colorido?</summary>
+                            <div class="faq__resposta" data-campo="faq_resposta_1"><p>Não. O miolo é em preto e branco, e só a capa é colorida. Use papel A4.</p></div>
+                        </details>
+                        <details class="faq">
+                            <summary data-campo="faq_pergunta_2">Recebo algo pelo correio?</summary>
+                            <div class="faq__resposta" data-campo="faq_resposta_2"><p>Não. É um material digital, em PDF, que você imprime em casa.</p></div>
+                        </details>
+                        <details class="faq">
+                            <summary data-campo="faq_pergunta_3">Serve para família católica?</summary>
+                            <div class="faq__resposta" data-campo="faq_resposta_3"><p>Sim. As histórias falam só de Jesus e do que a Bíblia conta, sem diferença de igreja.</p></div>
+                        </details>
+                        <details class="faq">
+                            <summary data-campo="faq_pergunta_4">Serve para o ministério do lar?</summary>
+                            <div class="faq__resposta" data-campo="faq_resposta_4"><p>Sim. Cada história é um encontro pronto. Quem compra pode imprimir cópias para as famílias que se reúnem com você.</p></div>
+                        </details>
+                        <details class="faq">
+                            <summary data-campo="faq_pergunta_5">Meu filho tem 9 anos. Serve?</summary>
+                            <div class="faq__resposta" data-campo="faq_resposta_5"><p>O material foi feito para crianças de 4 a 8 anos, sempre com um adulto junto.</p></div>
+                        </details>
+                        <details class="faq">
+                            <summary data-campo="faq_pergunta_6">E se eu não souber explicar?</summary>
+                            <div class="faq__resposta" data-campo="faq_resposta_6"><p>Cada página traz a dica “Para explicar”. Você lê junto com seu filho e conversa a partir dela.</p></div>
+                        </details>
+                        <div class="faq__cta">
+                            <a class="botao botao--claro" href="#oferta" data-checkout><span data-campo="botao_texto_7">Quero plantar a Palavra em casa</span><svg class="botao__seta" aria-hidden="true"><use href="#i-seta"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ================= SEÇÃO 13 · FECHO (bloco de texto centrado do modelo) ================= -->
+        <section class="secao fecho fecho--foto">
+            <img class="fecho__fundo" src="img/foto-mesa-pronta.webp" width="1248" height="832" alt="" loading="lazy">
+            <div class="container container--estreito centro" data-entrada>
+                <p class="fecho__frase" data-campo="fecho_texto">Uma noite por semana. A família inteira à mesa. <em>O ministério do seu lar começa assim.</em></p>
+                <p class="fecho__assinatura" data-campo="fecho_assinatura">Cristo está com você.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= RODAPÉ ================= -->
+    <footer class="rodape">
+        <div class="container rodape__linha">
+            <a class="marca marca--selo" href="#topo" aria-label="Início"><span class="marca__nome" data-campo="logo_rodape"><img class="marca__selo" src="img/selo.webp" width="525" height="200" alt="Sementinhas da Palavra, by Cristo Está Com Você" loading="lazy"></span></a>
+            <p data-campo="rodape_texto">© 2026 Cristo Está Com Você</p>
+            <div class="rodape__redes">
+                <a href="https://www.instagram.com/cristoestacomvoce/" aria-label="Instagram @cristoestacomvoce" data-campo="rodape_instagram_link"><svg><use href="#i-instagram"/></svg></a>
+            </div>
+        </div>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+/* ==================== Rolagem suave ==================== */
+/* Rolagem com inércia pelo Lenis (CDN, versão fixa). Roda em cima da rolagem nativa, então sticky e IntersectionObserver
+   seguem funcionando. Desligada com movimento reduzido ou se o Lenis não carregar (aí vale o scroll-behavior nativo).
+   Os links de âncora (#id) rolam pelo Lenis, descontando a altura do cabeçalho fixo. */
+(() => {
+    if (typeof Lenis === 'undefined' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const lenis = new Lenis({ duration: 1.1, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+    window.lenis = lenis;
+    const raf = (tempo) => { lenis.raf(tempo); requestAnimationFrame(raf); };
+    requestAnimationFrame(raf);
+    document.addEventListener('click', (e) => {
+        const link = e.target.closest && e.target.closest('a[href^="#"]');
+        if (!link) return;
+        const id = link.getAttribute('href');
+        if (id.length < 2) return;
+        const alvo = document.querySelector(id);
+        if (!alvo) return;
+        e.preventDefault();
+        const cabecalho = document.querySelector('[data-cabecalho]');
+        lenis.scrollTo(alvo, { offset: -(cabecalho ? cabecalho.offsetHeight : 0) });
+    });
+})();
+
+/* ==================== Configuração da página (link do checkout) ==================== */
+/* Todos os [data-checkout] recebem o link de CONFIG_PAGINA.checkout (definido no <head>). */
+(() => {
+    const link = window.CONFIG_PAGINA && window.CONFIG_PAGINA.checkout;
+    if (!link) return;
+    document.querySelectorAll('[data-checkout]').forEach((a) => { a.href = link; });
+})();
+
+/* ==================== Hero desfoca ao rolar ([data-hero-desfoque]) ==================== */
+/* Progresso = quanto do hero já foi rolado, a partir de --hero-desfoque-inicio (40%) até o hero sair da tela. */
+(() => {
+    const hero = document.querySelector('[data-hero-desfoque]');
+    if (!hero || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const inicio = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hero-desfoque-inicio')) || 0.4;
+    let pendente = false;
+    const atualizar = () => {
+        pendente = false;
+        const altura = hero.offsetHeight || 1;
+        const rolado = Math.min(1, Math.max(0, -hero.getBoundingClientRect().top / altura));
+        const progresso = Math.min(1, Math.max(0, (rolado - inicio) / (1 - inicio)));
+        hero.style.setProperty('--hero-progresso', progresso.toFixed(3));
+    };
+    const pedir = () => { if (!pendente) { pendente = true; requestAnimationFrame(atualizar); } };
+    addEventListener('scroll', pedir, { passive: true });
+    addEventListener('resize', pedir);
+    atualizar();
+})();
+
+/* ==================== Bolha do WhatsApp só depois do hero ([data-bolha]) ==================== */
+/* Também some enquanto o carrossel de módulos está andando com a rolagem no celular ([data-rolagem-horizontal].ativo). */
+(() => {
+    const bolha = document.querySelector('[data-bolha]');
+    const hero = document.querySelector('.hero');
+    const carrossel = document.querySelector('[data-rolagem-horizontal]');
+    if (!bolha) return;
+    if (!hero || !('IntersectionObserver' in window)) { bolha.classList.add('visivel'); return; }
+    let passouHero = false, noCarrossel = false;
+    const atualizar = () => bolha.classList.toggle('visivel', passouHero && !(noCarrossel && carrossel.classList.contains('ativo')));
+    new IntersectionObserver(([e]) => {
+        passouHero = !e.isIntersecting && e.boundingClientRect.top < 0;
+        atualizar();
+    }).observe(hero);
+    if (carrossel) {
+        new IntersectionObserver(([e]) => { noCarrossel = e.isIntersecting; atualizar(); }).observe(carrossel);
+        addEventListener('resize', atualizar);
+    }
+})();
+
+/* ==================== Cabeçalho que ganha fundo ao rolar ([data-cabecalho]) ==================== */
+(() => {
+    const cab = document.querySelector('[data-cabecalho]');
+    if (!cab) return;
+    const atualizar = () => cab.classList.toggle('esta-rolado', scrollY > 40);
+    atualizar();
+    addEventListener('scroll', atualizar, { passive: true });
+})();
+
+/* ==================== Entrada ao rolar ([data-entrada]) e gráfico que se desenha ([data-grafico]) ==================== */
+/* Ligada à rolagem: o elemento aparece quando entra por baixo e some de novo quando a pessoa sobe e ele sai por baixo.
+   O que já passou pelo topo da tela continua visível (não some ao descer). */
+(() => {
+    const itens = document.querySelectorAll('[data-entrada], [data-grafico]');
+    const classe = (el) => (el.hasAttribute('data-grafico') ? 'desenhou' : 'apareceu');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        itens.forEach((el) => el.classList.add(classe(el)));
+        return;
+    }
+    const obs = new IntersectionObserver((entradas) => {
+        entradas.forEach((e) => {
+            if (e.isIntersecting) e.target.classList.add(classe(e.target));
+            else if (e.boundingClientRect.top > 0) e.target.classList.remove(classe(e.target));   /* saiu por baixo */
+        });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    itens.forEach((el) => obs.observe(el));
+})();
+
+/* ==================== Cenas dos bônus ==================== */
+/* Em toda cena com data-sequencia="etapa:ms,…": roda as etapas em loop (troca o data-etapa; o CSS anima) a partir da
+   1ª quando a cena entra na tela e, ao sair, para e volta à 1ª etapa. Sem JS ou com movimento reduzido, a cena fica
+   na etapa escrita no HTML (a final). */
+(() => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+    document.querySelectorAll('.tema [data-sequencia]').forEach((cena) => {
+        const etapas = cena.dataset.sequencia.split(',').map((par) => {
+            const [nome, ms] = par.split(':');
+            return { nome: nome.trim(), ms: Number(ms) };
+        });
+        const espera = (ms) => new Promise((ok) => setTimeout(ok, ms));
+        const ir = (i) => { cena.dataset.etapa = etapas[i].nome; };
+        let rodada = 0;
+        ir(0);
+        async function loop() {
+            const minha = ++rodada;
+            for (;;) {
+                for (let i = 0; i < etapas.length; i++) {
+                    if (minha !== rodada) return;
+                    ir(i);
+                    await espera(etapas[i].ms);
+                }
+            }
+        }
+        new IntersectionObserver(([e]) => {
+            if (e.isIntersecting) loop();
+            else { rodada++; ir(0); }
+        }, { threshold: 0.35 }).observe(cena);
+    });
+})();
+
+/* ==================== Letras do círculo dos pilares ([data-letras]) ==================== */
+/* Separa o texto do campo em letras (<span style="--i">) para a animação de entrada e da onda. */
+(() => {
+    document.querySelectorAll('[data-letras]').forEach((el) => {
+        const texto = el.textContent.trim();
+        el.setAttribute('aria-label', texto);
+        el.innerHTML = [...texto].map((l, i) => `<span aria-hidden="true" style="--i:${i}">${l}</span>`).join('');
+    });
+})();
+
+/* ==================== Caixas de marcar ("para você que", [data-marcar]) ==================== */
+/* Marca e desmarca; atualiza o placar ([data-marcados], [data-total]), acende os trechos da barra
+   ([data-barra]) e põe .tem-marcado na seção para destacar o fechamento. */
+(() => {
+    const lista = document.querySelector('[data-marcar]');
+    if (!lista) return;
+    const secao = lista.closest('section');
+    const caixas = [...lista.querySelectorAll('.caixa-marcar')];
+    const placar = secao.querySelector('[data-marcados]');
+    const total = secao.querySelector('[data-total]');
+    const barra = secao.querySelector('[data-barra]');
+    if (total) total.textContent = caixas.length;
+    if (barra) barra.innerHTML = '<span></span>'.repeat(caixas.length);
+    const atualizar = () => {
+        const n = caixas.filter((b) => b.getAttribute('aria-pressed') === 'true').length;
+        if (placar) placar.textContent = n;
+        barra?.querySelectorAll('span').forEach((s, i) => s.classList.toggle('cheio', i < n));
+        secao.classList.toggle('tem-marcado', n > 0);
+    };
+    caixas.forEach((b) => b.addEventListener('click', () => {
+        b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+        atualizar();
+    }));
+})();
+
+/* ==================== Carrossel que anda com a rolagem no celular ([data-rolagem-horizontal]) ==================== */
+/* Abaixo de 768 px: o trecho ganha altura extra igual ao que o trilho tem para andar; enquanto o bloco está preso
+   (sticky), o progresso da rolagem vertical vira deslocamento horizontal. No desktop, com movimento reduzido ou sem
+   JS, fica o carrossel normal (rolagem lateral e setas). */
+(() => {
+    const area = document.querySelector('[data-rolagem-horizontal]');
+    if (!area) return;
+    const trilho = area.querySelector('.tecnicas__trilho');
+    const fixo = area.querySelector('.tecnicas__fixo');
+    const celular = matchMedia('(max-width: 767px)');
+    const reduzido = matchMedia('(prefers-reduced-motion: reduce)');
+    let distancia = 0, pendente = false;
+    const mover = () => {
+        pendente = false;
+        if (!area.classList.contains('ativo')) return;
+        const topo = parseFloat(getComputedStyle(fixo).top) || 0;
+        const percorrido = Math.min(distancia, Math.max(0, topo - area.getBoundingClientRect().top));
+        trilho.style.setProperty('--rolagem-x', (-percorrido).toFixed(1) + 'px');
+    };
+    const medir = () => {
+        const ligar = celular.matches && !reduzido.matches;
+        area.classList.toggle('ativo', ligar);
+        if (!ligar) { area.style.removeProperty('--rolagem-altura'); trilho.style.removeProperty('--rolagem-x'); return; }
+        trilho.scrollLeft = 0;
+        const ultimo = trilho.lastElementChild;
+        const respiro = parseFloat(getComputedStyle(trilho).paddingRight) || 0;
+        distancia = ultimo ? Math.max(0, ultimo.offsetLeft + ultimo.offsetWidth + respiro - trilho.clientWidth) : 0;
+        area.style.setProperty('--rolagem-altura', (fixo.offsetHeight + distancia) + 'px');
+        mover();
+    };
+    addEventListener('scroll', () => { if (!pendente) { pendente = true; requestAnimationFrame(mover); } }, { passive: true });
+    addEventListener('resize', medir);
+    celular.addEventListener('change', medir);
+    addEventListener('load', medir);
+    medir();
+})();
+
+/* ==================== Carrossel de conteúdos com setas ([data-carrossel]) ==================== */
+(() => {
+    const trilho = document.querySelector('[data-carrossel]');
+    if (!trilho) return;
+    const passo = () => (trilho.querySelector('.card-tecnica')?.offsetWidth || 240) + 16;
+    document.querySelector('[data-carrossel-voltar]')?.addEventListener('click', () => trilho.scrollBy({ left: -passo(), behavior: 'smooth' }));
+    document.querySelector('[data-carrossel-avancar]')?.addEventListener('click', () => trilho.scrollBy({ left: passo(), behavior: 'smooth' }));
+})();
+
+/* ==================== Perguntas: uma aberta de cada vez ([data-faq]) ==================== */
+(() => {
+    const grupo = document.querySelector('[data-faq]');
+    if (!grupo) return;
+    const itens = grupo.querySelectorAll('details');
+    itens.forEach((d) => d.addEventListener('toggle', () => {
+        if (d.open) itens.forEach((o) => { if (o !== d) o.open = false; });
+    }));
+})();
+
+/* ==================== Animações em loop só quando visíveis ==================== */
+/* Pausa faixas, selo girando e brilho dos pilares fora da tela. */
+(() => {
+    if (!('IntersectionObserver' in window)) return;
+    const alvos = document.querySelectorAll('.faixa-rolante, .texto-circulo, .pilar__numero, .pilares__orbita');
+    const obs = new IntersectionObserver((entradas) => {
+        entradas.forEach((e) => { e.target.style.animationPlayState = e.isIntersecting ? 'running' : 'paused'; });
+    });
+    alvos.forEach((el) => obs.observe(el));
+})();
+</script>
+</body>
+
+</html>
