@@ -10,6 +10,57 @@
     <meta name="description" content="30 histórias da Bíblia para ler, pintar, conversar e orar juntos. Uma noite por semana, a família inteira à mesa. Para crianças de 4 a 8 anos.">
     <meta name="theme-color" content="#FBF7EE">
     <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="canonical" href="https://cristoestacomvoce.com.br/sementes/">
+
+    <!-- Prévia ao compartilhar o link (WhatsApp, Facebook, Instagram) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Cristo Está Com Você">
+    <meta property="og:url" content="https://cristoestacomvoce.com.br/sementes/">
+    <meta property="og:title" content="Sementinhas da Palavra · histórias da Bíblia para pintar em família">
+    <meta property="og:description" content="30 histórias da Bíblia para ler, pintar, conversar e orar juntos. Uma noite por semana, a família inteira à mesa. Para crianças de 4 a 8 anos.">
+    <meta property="og:image" content="https://cristoestacomvoce.com.br/sementes/img/compartilhar.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="900">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- ================= RASTREAMENTO (tráfego pago) =================
+         Cole os IDs abaixo. Campo vazio = aquela ferramenta não carrega.
+         Eventos enviados:
+           • PageView / page_view ........ ao abrir a página
+           • ViewContent / view_item ..... quando a seção de preços (#oferta) aparece na tela
+           • InitiateCheckout / begin_checkout ... ao clicar em um botão que leva à Cakto (com valor e produto)
+           • Purchase ..................... NÃO é enviado daqui: configure o mesmo Pixel na Cakto (a compra acontece lá).
+         Os parâmetros da URL (utm_*, fbclid, gclid, src, sck) são repassados para os links da Cakto,
+         para a venda aparecer com a origem certa na Cakto. -->
+    <script>
+        window.CONFIG_RASTREIO = {
+            metaPixel: '',        // ex.: '1234567890123456'
+            ga4: '',              // ex.: 'G-XXXXXXXXXX'
+            googleAds: '',        // ex.: 'AW-123456789'
+            googleAdsCheckout: '' // rótulo de conversão do clique no checkout, ex.: 'AbCdEfGhIjk' (opcional)
+        };
+        (function () {
+            var C = window.CONFIG_RASTREIO;
+            if (C.metaPixel) {
+                !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+                fbq('init', C.metaPixel);
+                fbq('track', 'PageView');
+            }
+            var gId = C.ga4 || C.googleAds;
+            if (gId) {
+                var s = document.createElement('script');
+                s.async = true;
+                s.src = 'https://www.googletagmanager.com/gtag/js?id=' + gId;
+                document.head.appendChild(s);
+                window.dataLayer = window.dataLayer || [];
+                window.gtag = function () { dataLayer.push(arguments); };
+                gtag('js', new Date());
+                if (C.ga4) gtag('config', C.ga4);
+                if (C.googleAds) gtag('config', C.googleAds);
+            }
+        })();
+    </script>
 
     <!-- ================= CONFIGURAÇÃO DA PÁGINA =================
          Troque aqui o link do checkout: todos os botões de compra ([data-checkout]) usam este endereço.
@@ -1966,8 +2017,8 @@ p.texto-corrido__abre, .kit__rotulo, .geracoes__rotulo {
                         <h2 class="titulo-secao" data-campo="faq_titulo">Perguntas rápidas</h2>
                         <div class="faq-secao__contatos">
                             <!-- Copy 11B. Compartilhar pelo WhatsApp, sem número: abre a escolha do contato com a mensagem pronta.
-                                 Trocar [INSERIR link da página] pelo endereço final quando a página for ao ar. -->
-                            <a class="card-contato" href="https://wa.me/?text=Achei%20um%20material%20lindo%20para%20fazer%20um%20encontro%20com%20as%20crian%C3%A7as%20em%20casa%2C%20uma%20vez%20por%20semana%2C%20com%20hist%C3%B3rias%20da%20B%C3%ADblia%20para%20pintar%20e%20orar%20juntos.%20Olha%3A%20%5BINSERIR%20link%20da%20p%C3%A1gina%5D" target="_blank" rel="noopener" data-campo="whatsapp_link"><span class="card-contato__icone" aria-hidden="true"><svg><use href="#i-whatsapp"/></svg></span><span class="card-contato__texto"><strong data-campo="contato_titulo_1">Mande para outra família</strong><span data-campo="contato_texto_1">Conhece uma família que também quer viver o ministério do lar? Mande esta página para ela.</span><span class="card-contato__acao">Enviar para uma família</span></span></a>
+                                 Link da página já preenchido (com utm_source=whatsapp para medir indicações). -->
+                            <a class="card-contato" href="https://wa.me/?text=Achei%20um%20material%20lindo%20para%20fazer%20um%20encontro%20com%20as%20crian%C3%A7as%20em%20casa%2C%20uma%20vez%20por%20semana%2C%20com%20hist%C3%B3rias%20da%20B%C3%ADblia%20para%20pintar%20e%20orar%20juntos.%20Olha%3A%20https%3A%2F%2Fcristoestacomvoce.com.br%2Fsementes%2F%3Futm_source%3Dwhatsapp%26utm_medium%3Dindicacao" target="_blank" rel="noopener" data-campo="whatsapp_link"><span class="card-contato__icone" aria-hidden="true"><svg><use href="#i-whatsapp"/></svg></span><span class="card-contato__texto"><strong data-campo="contato_titulo_1">Mande para outra família</strong><span data-campo="contato_texto_1">Conhece uma família que também quer viver o ministério do lar? Mande esta página para ela.</span><span class="card-contato__acao">Enviar para uma família</span></span></a>
                         </div>
                     </div>
                     <div data-faq data-entrada="direita">
@@ -2024,6 +2075,71 @@ p.texto-corrido__abre, .kit__rotulo, .geracoes__rotulo {
         </div>
     </footer>
 
+<script>
+/* ================= RASTREAMENTO: eventos e repasse de UTMs para a Cakto ================= */
+(function () {
+    var C = window.CONFIG_RASTREIO || {};
+    var PRODUTOS = {
+        'k8kwauv_1437680': { id: 'kit', nome: 'Sementinhas da Palavra · Kit Vol. 1 + Vol. 2', valor: 24.90 },
+        'o8fupkt_1437600': { id: 'vol1', nome: 'Sementinhas da Palavra · Vol. 1 Velho Testamento', valor: 14.90 },
+        'yujdvy3_1437638': { id: 'vol2', nome: 'Sementinhas da Palavra · Vol. 2 Novo Testamento', valor: 14.90 }
+    };
+    var CHAVES = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'fbclid', 'gclid', 'wbraid', 'gbraid', 'src', 'sck'];
+
+    function evento(meta, google, dados) {
+        try { if (C.metaPixel && window.fbq) fbq('track', meta, dados.meta); } catch (e) {}
+        try { if (window.gtag) gtag('event', google, dados.google); } catch (e) {}
+    }
+
+    /* Guarda os parâmetros da primeira visita da sessão (se a pessoa navegar e voltar sem eles, não perde a origem) */
+    var params = {};
+    try { params = JSON.parse(sessionStorage.getItem('rastreio_params') || '{}'); } catch (e) {}
+    var agora = new URLSearchParams(location.search);
+    CHAVES.forEach(function (k) { if (agora.get(k)) params[k] = agora.get(k); });
+    try { sessionStorage.setItem('rastreio_params', JSON.stringify(params)); } catch (e) {}
+
+    function produtoDoLink(href) {
+        var m = /pay\.cakto\.com\.br\/([^/?#]+)/.exec(href || '');
+        return m ? { codigo: m[1], info: PRODUTOS[m[1]] } : null;
+    }
+
+    /* Repasse das UTMs para cada link da Cakto */
+    document.querySelectorAll('a[href*="pay.cakto.com.br"]').forEach(function (a) {
+        try {
+            var url = new URL(a.href);
+            Object.keys(params).forEach(function (k) { if (!url.searchParams.has(k)) url.searchParams.set(k, params[k]); });
+            a.href = url.toString();
+        } catch (e) {}
+    });
+
+    /* InitiateCheckout / begin_checkout no clique */
+    document.addEventListener('click', function (ev) {
+        var a = ev.target.closest && ev.target.closest('a[href*="pay.cakto.com.br"]');
+        if (!a) return;
+        var p = produtoDoLink(a.href);
+        var info = (p && p.info) || { id: p ? p.codigo : 'desconhecido', nome: 'Sementinhas da Palavra', valor: 0 };
+        evento('InitiateCheckout', 'begin_checkout', {
+            meta: { content_ids: [info.id], content_name: info.nome, content_type: 'product', value: info.valor, currency: 'BRL', num_items: 1 },
+            google: { currency: 'BRL', value: info.valor, items: [{ item_id: info.id, item_name: info.nome, price: info.valor, quantity: 1 }] }
+        });
+        try { if (window.gtag && C.googleAds && C.googleAdsCheckout) gtag('event', 'conversion', { send_to: C.googleAds + '/' + C.googleAdsCheckout, value: info.valor, currency: 'BRL' }); } catch (e) {}
+    }, true);
+
+    /* ViewContent / view_item quando a seção de preços aparece (uma vez) */
+    var oferta = document.getElementById('oferta');
+    if (oferta && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entradas) {
+            if (!entradas.some(function (e) { return e.isIntersecting; })) return;
+            io.disconnect();
+            evento('ViewContent', 'view_item', {
+                meta: { content_ids: ['kit', 'vol1', 'vol2'], content_name: 'Sementinhas da Palavra · ofertas', content_type: 'product', value: 24.90, currency: 'BRL' },
+                google: { currency: 'BRL', value: 24.90, items: [{ item_id: 'kit', item_name: PRODUTOS['k8kwauv_1437680'].nome, price: 24.90 }] }
+            });
+        }, { threshold: 0.25 });
+        io.observe(oferta);
+    }
+})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
 /* ==================== Rolagem suave ==================== */
